@@ -34,7 +34,7 @@
 @font-face{font-family:"Nunito";src:url(nunito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Nunito";src:url(nunito-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Nunito";src:url(nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:"Righteous";src:url(righteous-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Baloo 2";src:url(baloo-2-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:"Caveat";src:url(caveat-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 :root{
   --papier:#f8eedc; --papier2:#f0dfbf; --brique:#c0462e; --brique-f:#9c3521; --orange:#e8862f; --soleil:#f2b53a;
@@ -47,8 +47,8 @@ body{font:17px/1.62 var(--texte);color:var(--encre);background:var(--papier) rad
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
 button,input,select{font:inherit;color:inherit}
-h1,h2,h3{font-family:var(--titre);font-weight:800;font-variation-settings:"SOFT" 100,"WONK" 0,"opsz" 72;line-height:1.02;letter-spacing:-.012em;color:var(--olive)}
-h2{font-size:clamp(2.3rem,4.8vw,3.8rem);margin-bottom:.4em}
+h1,h2,h3{font-family:var(--titre);font-weight:800;font-variation-settings:"SOFT" 100,"WONK" 0,"opsz" 72;line-height:1.02;letter-spacing:-.012em;color:var(--brique)}
+h2{font-size:clamp(1.75rem,3.2vw,2.35rem);margin-bottom:.4em}
 h2.rouge{color:var(--brique)}
 h2 + p.main{margin:-.1em 0 .75em}
 p+p{margin-top:.85em}
@@ -84,12 +84,51 @@ section{padding:96px 0;position:relative}
 .top-boutons{display:flex;gap:10px;flex:none}
 @media (max-width:700px){.top .journee-btn{display:none}}
 @media (max-width:370px){.logo .nom{font-size:.8rem!important}.logo{gap:5px!important}.top .bouton{padding:.5em .8em!important}}
-.logo .nom{font-family:"Righteous",var(--titre)!important;font-weight:400!important;font-variation-settings:normal!important;text-transform:none!important;letter-spacing:0!important;word-spacing:normal!important}
+.logo .nom{font-family:"Baloo 2",var(--titre)!important;font-weight:800!important;font-variation-settings:normal!important;text-transform:none!important;letter-spacing:0!important;word-spacing:normal!important}
 .logo .nom{font-size:2.05rem!important}
 @media (max-width:1300px){.logo .nom{font-size:1.8rem!important}}
 @media (max-width:560px){.logo .nom{font-size:1.4rem!important}}
 @media (max-width:420px){.logo .nom{font-size:1.22rem!important}}
 @media (max-width:370px){.logo .nom{font-size:1.06rem!important}}
+.logo .nom{font-size:2.45rem!important}
+@media (max-width:1300px){.logo .nom{font-size:2.1rem!important}}
+@media (max-width:700px){.logo .nom{font-size:1.5rem!important;line-height:.95!important;white-space:normal!important}.logo .nom .l1,.logo .nom .l2{display:block;white-space:nowrap}}
+@media (max-width:370px){.logo .nom{font-size:1.3rem!important}}
+.famille-dessin{display:block;width:140px;height:150px;margin:10px 0 0 auto;transform:rotate(4deg)}
+@media (max-width:900px){.famille-dessin{width:110px;height:118px}}
+.hero h1{position:relative}
+.direct-hero{position:relative;display:block!important;width:fit-content;margin-left:auto!important;margin-right:auto!important}
+.hero .droite{position:relative}
+.hero .soleil-haut{position:absolute;z-index:3;width:130px;height:130px;right:-28px;top:-44px;transform:rotate(12deg)}
+@media (max-width:900px){.hero .soleil-haut{width:92px;height:92px;right:-6px;top:-30px}}
+.direct-hero .soleil-titre{position:absolute;width:84px;height:84px;right:-112px;bottom:-26px;transform:rotate(12deg)}
+@media (max-width:900px){.direct-hero .soleil-titre{width:62px;height:62px;right:-2px;bottom:-78px}}
+.pile-zone{max-width:560px;margin:10px auto 0}
+.pile{display:grid;position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pile .pola{grid-area:1/1;cursor:pointer;transition:transform .45s cubic-bezier(.2,.7,.3,1),opacity .45s}
+.pile .pola:hover{transform:rotate(var(--r,0deg))}
+.pile .pola::before,.pile .pola::after{content:none}
+.pile .pola .cadre{--ar:3/2;display:block;position:relative}
+.pile .pola .cadre img{position:absolute;inset:0;pointer-events:none}
+.pile .pola.part{transform:translateX(115%) rotate(18deg)!important;opacity:0}
+.pile .pola.arrive{transform:translateX(-115%) rotate(-18deg)!important;opacity:0;transition:none}
+.pile-nav{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:36px}
+.pile-nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--brique);background:#fff;color:var(--brique);font-size:1.3rem;font-weight:800;cursor:pointer}
+.pile-compte{font-weight:800;color:var(--encre);min-width:3.5em;text-align:center}
+.pile-astuce{text-align:center;font-family:var(--main);font-size:1.3rem;color:var(--brique);margin-top:6px}
+@media (max-width:900px){.pile-zone{max-width:88vw}}
+@media (max-width:1250px) and (min-width:901px){.maison .maison-dessin{right:-24px}}
+.top .btn-dispo{font-size:.88rem!important;padding:.55em 1.15em!important}
+.logo .nom{font-size:2.8rem!important}
+@media (max-width:1300px){.logo .nom{font-size:2.4rem!important}}
+@media (max-width:1100px){.logo .nom{font-size:2rem!important}}
+@media (max-width:700px){.logo .nom{font-size:1.7rem!important}}
+@media (max-width:370px){.logo .nom{font-size:1.45rem!important}.top .btn-dispo{font-size:.8rem!important;padding:.5em .8em!important}}
+.option .film-zone{max-width:290px;margin:0 auto}
+.option .film{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(58,42,30,.25)}
+.option .film video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.option .film-leg{text-align:center;font-family:var(--main);font-size:1.4rem;color:var(--brique);margin-top:14px}
+@media (max-width:900px){.option .film-zone{max-width:230px}}
 </style>
 </head>
 <body>
@@ -133,6 +172,39 @@ section{padding:96px 0;position:relative}
       <path d="M40 72 q4 -4 8 0 M38 88 q5 -4 9 0 M80 82 q4 -4 8 0 M88 44 q4 -3 7 0 M88 56 q4 -3 7 0" stroke="#c9a476" stroke-width="2.5" fill="none"/>
       <circle cx="99" cy="26" r="3" fill="#3a2a1e"/>
       <path d="M106 33 q3 2 5 -1" stroke="#3a2a1e" stroke-width="2.5" fill="none"/>
+    </g></symbol>
+    <symbol id="famille-enfant" viewBox="0 0 150 160"><g filter="url(#crayon2)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 148 C40 143 80 151 142 146" stroke="#6b8e3a" stroke-width="4" fill="none"/>
+      <path d="M38 98 L33 144 M52 98 L56 144" stroke="#3a2a1e" stroke-width="5" fill="none"/>
+      <path d="M30 52 C30 46 58 46 60 52 L64 100 L26 100 Z" fill="#5f8fb8" stroke="#3d6b91" stroke-width="3"/>
+      <path d="M31 58 L18 92" stroke="#3d6b91" stroke-width="5" fill="none"/>
+      <path d="M59 58 C70 70 80 84 93 96" stroke="#3d6b91" stroke-width="5" fill="none"/>
+      <circle cx="45" cy="34" r="14" fill="#f3cfa6" stroke="#8a5a2b" stroke-width="3"/>
+      <path d="M31 30 C33 17 57 15 59 29 C52 24 40 23 31 30 Z" fill="#6b4a2e" stroke="#6b4a2e" stroke-width="2"/>
+      <circle cx="40" cy="35" r="1.8" fill="#3a2a1e"/><circle cx="50" cy="35" r="1.8" fill="#3a2a1e"/>
+      <path d="M40 41 Q45 45 50 41" stroke="#3a2a1e" stroke-width="2" fill="none"/>
+      <path d="M100 126 L97 145 M110 126 L113 145" stroke="#3a2a1e" stroke-width="4" fill="none"/>
+      <path d="M105 92 L120 128 L90 128 Z" fill="#c0462e" stroke="#9c3521" stroke-width="3"/>
+      <path d="M101 98 L93 96" stroke="#9c3521" stroke-width="4" fill="none"/>
+      <path d="M110 98 L122 110" stroke="#9c3521" stroke-width="4" fill="none"/>
+      <circle cx="105" cy="80" r="11" fill="#f3cfa6" stroke="#8a5a2b" stroke-width="3"/>
+      <path d="M94 76 C95 66 115 65 116 76 C110 72 100 72 94 76 Z" fill="#e8a92f" stroke="#c9861a" stroke-width="2"/>
+      <path d="M94 76 C88 78 86 86 89 90 M116 76 C122 78 124 86 121 90" stroke="#e8a92f" stroke-width="4" fill="none"/>
+      <circle cx="101" cy="81" r="1.6" fill="#3a2a1e"/><circle cx="109" cy="81" r="1.6" fill="#3a2a1e"/>
+      <path d="M101 86 Q105 89 109 86" stroke="#3a2a1e" stroke-width="2" fill="none"/>
+      <path d="M77 64 C74 58 66 60 70 67 L77 74 L84 67 C88 60 80 58 77 64 Z" fill="#e05a6a" stroke="#c0462e" stroke-width="2"/>
+    </g></symbol>
+    <symbol id="bol-enfant" viewBox="0 0 170 140"><g filter="url(#crayon2)" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="85" cy="118" rx="60" ry="13" fill="#e9876f" stroke="#9c3521" stroke-width="4"/>
+      <path d="M27 66 Q30 114 85 116 Q140 114 143 66 Z" fill="#f2c46a" stroke="#6b4a2e" stroke-width="4"/>
+      <path d="M36 84 Q85 100 134 84" stroke="#6b4a2e" stroke-width="3" fill="none"/>
+      <path d="M44 96 Q85 108 126 96" stroke="#6b4a2e" stroke-width="2.5" fill="none" stroke-dasharray="2 7"/>
+      <ellipse cx="85" cy="66" rx="58" ry="13" fill="#f9e2a6" stroke="#6b4a2e" stroke-width="4"/>
+      <ellipse cx="85" cy="68" rx="44" ry="7" fill="none" stroke="#c9a476" stroke-width="2.5"/>
+      <path d="M118 30 L156 62" stroke="#8a5a2b" stroke-width="6" fill="none"/>
+      <circle cx="116" cy="28" r="9" fill="#c0462e" stroke="#9c3521" stroke-width="3"/>
+      <path d="M20 46 Q12 36 20 24 M10 52 Q-2 36 10 18" stroke="#f2b53a" stroke-width="4" fill="none"/>
+      <path d="M150 34 Q158 24 152 12" stroke="#f2b53a" stroke-width="4" fill="none"/>
     </g></symbol>
     <symbol id="maison-enfant" viewBox="0 0 150 124"><g filter="url(#crayon2)" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M84 40 V24 H95 V50" stroke="#9c3521" stroke-width="3.5"/>
@@ -178,7 +250,7 @@ section{padding:96px 0;position:relative}
   <div class="wrap">
     <a href="#" class="logo" aria-label="Vos vacances au Revest, retour en haut">
       <svg aria-hidden="true"><use href="#soleil"/></svg>
-      <span class="nom">Vos vacances au Revest</span>
+      <span class="nom"><span class="l1">Vos vacances</span> <span class="l2">au Revest</span></span>
     </a>
     <nav aria-label="Menu">
       <a href="#dehors">Piscine</a>
@@ -186,7 +258,7 @@ section{padding:96px 0;position:relative}
       <a href="#animaux">Les animaux</a>
       <a href="#pratique">Infos</a>
     </nav>
-    <div class="top-boutons"><a href="#journee" class="bouton ligne journee-btn">Une journée ici</a><a href="#calendrier" class="bouton"><span class="long">Voir les disponibilités</span><span class="court">Réserver</span></a></div>
+    <div class="top-boutons"><a href="#calendrier" class="bouton btn-dispo">Disponibilités</a></div>
   </div>
 </header>
 
@@ -194,7 +266,7 @@ section{padding:96px 0;position:relative}
 .hero{padding:44px 0 40px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
 .hero .sous{font-weight:800;color:var(--brique);font-size:.92rem;letter-spacing:.02em;margin-bottom:14px}
-.hero h1{font-size:clamp(2.7rem,4.3vw,4.1rem);line-height:.98}
+.hero h1{font-size:clamp(1.95rem,3.4vw,2.5rem);line-height:1.02}
 .hero h1 .r{display:block}
 .hero h1{color:var(--brique)}
 .hero h1{margin-bottom:22px}
@@ -205,7 +277,7 @@ section{padding:96px 0;position:relative}
 .hero .intro{margin-bottom:24px;font-size:.97rem}
 .hero .intro p+p{margin-top:.6em}
 .hero .intro .lignes{font-weight:600;line-height:1.7}
-.hero .intro .accroche{font-size:1.75rem;margin:-4px 0 .45em}
+.hero .intro .accroche{font-size:1.35rem;display:inline-block;transform:rotate(-2.5deg);transform-origin:left center;margin:0 0 .6em}
 .hero .refuge{font-weight:800;color:var(--olive);font-size:1.08rem;margin-bottom:.3em}
 .hero .intro .fin{font-size:1.5rem;margin-top:.5em;transform:rotate(-1.5deg)}
 .hero .boutons{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;margin-top:30px}
@@ -244,6 +316,7 @@ section{padding:96px 0;position:relative}
       <p class="direct-hero"><strong>En direct, c'est moins cher.</strong> Même maison, même accueil, sans frais de plateforme. <span class="a-partir">À partir de 1&nbsp;150&nbsp;€ la semaine</span></p>
     </div>
     <div class="droite">
+      <svg class="soleil-haut" aria-hidden="true"><use href="#soleil-enfant"/></svg>
     <div class="une">
       <button type="button" class="photo" data-grand="piscine-ouverture" aria-label="Agrandir : la piscine au pied de la montagne"><img src="piscine-ouverture%20%283%29.jpg" srcset="piscine-ouverture%20%283%29.jpg 405w, piscine-ouverture.jpg 900w" sizes="(max-width:900px) 92vw, 720px" alt="La piscine au pied de la montagne, sous le ciel bleu"></button>
       <span class="tampon" aria-hidden="true">Piscine<br>privée</span>
@@ -435,8 +508,9 @@ section{padding:96px 0;position:relative}
 .coches{list-style:none}
 .coches li{display:flex;gap:10px;padding:4px 0;font-weight:600}
 .coches li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--olive);color:#fff;font-size:.78rem;display:grid;place-items:center;margin-top:2px;font-weight:800}
-.maison .maison-dessin{display:block;width:150px;height:124px;margin:44px 0 0 46%;transform:rotate(-7deg)}
-@media (max-width:900px){.maison .maison-dessin{width:96px;height:80px;margin:14px 0 0 auto;transform:rotate(6deg)}}
+.maison .avec-maison{position:relative}
+.maison .maison-dessin{position:absolute;right:-60px;top:-46px;width:130px;height:108px;transform:rotate(-6deg);pointer-events:none}
+@media (max-width:900px){.maison .maison-dessin{position:static;float:right;width:84px;height:70px;margin:-14px -8px -12px auto;align-self:flex-start}.maison .avec-maison{min-height:44px}.maison .avec-maison + li{clear:right}}
 .mur{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 26px;align-items:start}
 .mur .pola:nth-child(1){--r:-3deg}
 .mur .pola:nth-child(2){--r:2.5deg;margin-top:30px}
@@ -460,7 +534,6 @@ section{padding:96px 0;position:relative}
         <h2 class="rouge">Comme à la maison.</h2>
         <p class="main">votre chez-vous de l'été</p>
         <p>Un rez-de-villa indépendant pour 6 personnes, avec son entrée privée, son accès direct et sans vis-à-vis.</p>
-        <svg class="maison-dessin" aria-hidden="true"><use href="#maison-enfant"/></svg>
       </div>
       <ul class="coches revele">
         <li>Cuisine équipée ouverte sur le séjour : plaques de cuisson, four micro-ondes combiné, lave-vaisselle, grand réfrigérateur avec un vrai congélateur, cafetières Nespresso et Dolce Gusto</li>
@@ -469,7 +542,7 @@ section{padding:96px 0;position:relative}
         <li>Salle de bain avec meuble double vasque et lave-linge</li>
         <li>Murs de pierre épais qui gardent la fraîcheur, ventilateur dans chaque pièce</li>
         <li><span><b class="surligne">Netflix et Canal+ offerts</b>, Wi-Fi par la fibre</span></li>
-        <li>Grand étendoir extérieur</li>
+        <li class="avec-maison">Grand étendoir extérieur<svg class="maison-dessin" aria-hidden="true"><use href="#maison-enfant"/></svg></li>
         <li>Table intérieure relevable pour dîner à six</li>
         <li>Grande terrasse éclairée le soir, pour en profiter jusque tard dans la nuit</li>
         <li>Barbecue à gaz à côté de la terrasse</li>
@@ -477,13 +550,17 @@ section{padding:96px 0;position:relative}
         <li>2 places de parking privées, portail électrique</li>
       </ul>
     </div>
-    <div class="mur">
-      <button type="button" class="pola revele" data-grand="cuisine-sejour"><span class="cadre"><img src="cuisine-sejour%20%2823%29.jpg" alt="La cuisine ouverte et le séjour" loading="lazy"></span><span class="main">cuisine et séjour</span></button>
-      <button type="button" class="pola revele" data-grand="salon-sejour"><span class="cadre"><img src="salon-sejour%20%2815%29.jpg" alt="Le salon : canapé d'angle convertible gris, table basse relevable et buffet" loading="lazy"></span><span class="main">le canapé convertible</span></button>
-      <button type="button" class="pola revele" data-grand="chambre-africaine"><span class="cadre"><img src="chambre-africaine%20%288%29.jpg" alt="La chambre à la décoration africaine, avec un lit double" loading="lazy"></span><span class="main">la chambre africaine</span></button>
-      <button type="button" class="pola revele" data-grand="chambre-marine"><span class="cadre"><img src="chambre-marine%20%2822%29.jpg" alt="La chambre aux couleurs marines, avec un lit double" loading="lazy"></span><span class="main">la chambre marine</span></button>
-      <button type="button" class="pola revele" data-grand="salle-de-bain-double-vasque"><span class="cadre"><img src="salle-de-bain-double-vasque%20%2821%29.jpg" alt="La salle de bain avec double vasque" loading="lazy"></span><span class="main">grande salle de bain</span></button>
-      <button type="button" class="pola revele" data-grand="parking"><span class="cadre"><img src="parking%20%2820%29.jpg" alt="Le parking privé, deux voitures garées devant la montagne" loading="lazy"></span><span class="main">2 places de parking privées</span></button>
+    <div class="pile-zone revele">
+    <div class="pile" id="pile" aria-label="Photos de la maison : touchez pour voir la suivante">
+      <button type="button" class="pola" data-grand="cuisine-sejour"><span class="cadre"><img src="cuisine-sejour%20%2823%29.jpg" alt="La cuisine ouverte et le séjour" loading="lazy"></span><span class="main">cuisine et séjour</span></button>
+      <button type="button" class="pola" data-grand="salon-sejour"><span class="cadre"><img src="salon-sejour%20%2815%29.jpg" alt="Le salon : canapé d'angle convertible gris, table basse relevable et buffet" loading="lazy"></span><span class="main">le canapé convertible</span></button>
+      <button type="button" class="pola" data-grand="chambre-africaine"><span class="cadre"><img src="chambre-africaine%20%288%29.jpg" alt="La chambre à la décoration africaine, avec un lit double" loading="lazy"></span><span class="main">la chambre africaine</span></button>
+      <button type="button" class="pola" data-grand="chambre-marine"><span class="cadre"><img src="chambre-marine%20%2822%29.jpg" alt="La chambre aux couleurs marines, avec un lit double" loading="lazy"></span><span class="main">la chambre marine</span></button>
+      <button type="button" class="pola" data-grand="salle-de-bain-double-vasque"><span class="cadre"><img src="salle-de-bain-double-vasque%20%2821%29.jpg" alt="La salle de bain avec double vasque" loading="lazy"></span><span class="main">grande salle de bain</span></button>
+      <button type="button" class="pola" data-grand="parking"><span class="cadre"><img src="parking%20%2820%29.jpg" alt="Le parking privé, deux voitures garées devant la montagne" loading="lazy"></span><span class="main">2 places de parking privées</span></button>
+    </div>
+      <div class="pile-nav"><button type="button" class="pile-prec" aria-label="Photo précédente">←</button><span class="pile-compte" id="pileCompte">1 / 6</span><button type="button" class="pile-suiv" aria-label="Photo suivante">→</button></div>
+      <p class="pile-astuce">touchez la photo pour voir la suivante</p>
     </div>
   </div>
 </section>
@@ -535,8 +612,7 @@ section{padding:96px 0;position:relative}
       <figure class="plus"><blockquote>Le cadre était parfait, apaisant, mention spéciale pour les animaux, les enfants ont adoré, et surtout très propre. Hôte très agréable et chaleureuse. Nous reviendrons avec certitude.</blockquote><figcaption>Djamilla, juillet 2022</figcaption></figure>
       <figure class="plus"><blockquote>L'endroit est idyllique et idéal avec de jeunes enfants. […] Nous avons davantage passé de temps dehors, entre la belle piscine, la belle terrasse ombragée et l'immense espace extérieur avec les chèvres, les lamas et les poules. […] La propriétaire est très accueillante, accommodante et discrète.</blockquote><figcaption>Anne-Marie, juin 2022</figcaption></figure>
     </div>
-    <p class="encore"><button type="button" class="bouton ligne" id="plus-avis" aria-expanded="false">Lire d'autres avis</button></p>
-    <p class="direct-avis">Ces avis sont tous sur Airbnb. Ici, c'est la même maison et le même accueil, <b>sans frais de plateforme</b>.</p>
+    <p class="encore"><button type="button" class="bouton ligne" id="plus-avis" aria-expanded="false">Lire d'autres avis, disponibles sur Airbnb</button></p>
   </div>
 </section>
 
@@ -546,20 +622,19 @@ section{padding:96px 0;position:relative}
 .trio .pola{position:absolute;width:41%}
 .trio .pola:nth-child(1){left:2%;top:0;--r:-6deg}
 .trio .pola:nth-child(2){left:29%;top:290px;--r:4deg;z-index:2}
-.trio .pola:nth-child(3){right:2%;top:40px;--r:7deg}
+.trio .pola:nth-child(3){right:13%;top:60px;--r:7deg;width:29%}
 .trio .pola .cadre{--ar:1/1;display:block;position:relative}
 .trio .pola .cadre img{position:absolute;inset:0}
 .animaux .regle{margin-top:16px;background:var(--papier2);border-radius:18px 24px 16px 22px;padding:12px 16px;font-size:.95rem}
 .animaux{position:relative}
-.animaux .lama-dessin{width:150px;height:162px;left:2vw;top:18px;transform:rotate(-4deg)}
-@media (max-width:900px){.animaux .lama-dessin{width:78px;height:84px;left:auto;right:4vw;top:14px}}
-@media (max-width:900px){.animaux .wrap{grid-template-columns:1fr;gap:10px}.trio{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:20px}.trio .pola{position:static;width:auto}.trio .pola:nth-child(3){grid-column:1 / -1;width:60%;margin:0 auto}}
+.animaux .lama-dessin{position:absolute;right:-2%;top:150px;width:120px;height:130px;transform:rotate(-5deg)}
+@media (max-width:900px){.animaux .lama-dessin{position:static;grid-column:2;grid-row:2;justify-self:center;align-self:center;width:110px;height:118px;transform:rotate(5deg)}}
+@media (max-width:900px){.animaux .wrap{grid-template-columns:1fr;gap:10px}.trio{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:20px}.trio .pola{position:static;width:auto}.trio .pola:nth-child(3){grid-column:1;grid-row:2;width:82%;margin:0 auto}}
 </style>
 <section class="animaux" id="animaux">
-  <svg class="deco lama-dessin" aria-hidden="true"><use href="#lama-enfant"/></svg>
   <div class="wrap">
     <div class="revele">
-      <h2 class="rouge">Des voisins à poils et à plumes.</h2>
+      <h2 class="rouge">Des voisins à plumes et à poils.</h2>
       <p class="main">chèvres, poules et lamas</p>
       <p>Les animaux font partie de notre quotidien. Chèvres, poules et lamas vivent en liberté sur le domaine et entretiennent une partie des 16&nbsp;000&nbsp;m² par éco-pâturage, au milieu des oliviers, des amandiers et des pins.</p>
       <p>Petits et grands peuvent les observer, et donner certains fruits ou légumes aux chèvres et aux poules, avec mon accord.</p>
@@ -569,6 +644,7 @@ section{padding:96px 0;position:relative}
       <button type="button" class="pola scotch" data-grand="chevre-domaine"><span class="cadre"><img src="chevre-domaine%20%284%29.jpg" alt="Une chèvre du domaine sur les rochers" loading="lazy"></span><span class="main">une habitante ♡</span></button>
       <button type="button" class="pola" data-grand="lamas-gros-plan"><span class="cadre"><img src="lamas-gros-plan%20%282%29.jpg" alt="Deux lamas en gros plan, sous les oliviers" loading="lazy"></span><span class="main">les compagnons à 4 pattes</span></button>
       <button type="button" class="pola" data-grand="poule-domaine"><span class="cadre"><img src="poule-domaine%20%2811%29.jpg" alt="Une poule du domaine" loading="lazy"></span><span class="main">les poules</span></button>
+      <svg class="lama-dessin" aria-hidden="true"><use href="#lama-enfant"/></svg>
     </div>
   </div>
 </section>
@@ -669,8 +745,9 @@ section{padding:96px 0;position:relative}
 .histoire .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:60px;align-items:center}
 .histoire .badge{display:inline-block;background:var(--soleil);font-weight:800;padding:.25em .9em;border-radius:999px;transform:rotate(-4deg);margin-bottom:14px}
 .histoire .pola .cadre{--ar:3/2.1}
-.histoire .pola{--r:-2deg;margin-top:90px}
-@media (max-width:900px){.histoire .pola{margin-top:0}}
+.histoire .pola{--r:-6deg;margin-top:40px;max-width:450px;justify-self:center}
+.histoire .pola.revele.vu{transform:rotate(var(--r))}
+@media (max-width:900px){.histoire .pola{margin-top:0;max-width:300px}}
 .frise{list-style:none;margin-top:26px;border-left:3px dashed rgba(192,70,46,.5);padding-left:26px}
 .frise li{position:relative;padding-bottom:18px}
 .frise li::before{content:"";position:absolute;left:-36px;top:.35em;width:18px;height:18px;border-radius:50%;background:var(--soleil);border:3px solid var(--papier2)}
@@ -691,6 +768,7 @@ section{padding:96px 0;position:relative}
         <li><strong>Aujourd'hui</strong>J'habite à l'étage. Je vous accueille personnellement à votre arrivée, puis je m'efface pour vous laisser profiter. Et si vous avez besoin de moi, je suis là.</li>
       </ol>
       <p class="main signature">Au plaisir de vous accueillir, Aline</p>
+      <svg class="famille-dessin" aria-hidden="true"><use href="#famille-enfant"/></svg>
     </div>
   </div>
 </section>
@@ -729,29 +807,43 @@ section{padding:96px 0;position:relative}
 .option .en-sup{display:inline-block;background:var(--papier2);color:var(--encre);font-weight:800;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.35em 1em;margin:4px 0 14px}
 .option .prix{display:inline-block;margin-top:16px;background:var(--soleil);color:var(--encre);font-weight:800;border-radius:999px;padding:.45em 1.1em;font-size:.95rem}
 .option .petit-sup{font-size:.92rem;color:var(--gris);margin-top:10px}
-.option .detail-sup{margin-top:6px;font-weight:700}
+.option .detail-sup{margin-top:10px;font-weight:700;text-align:center}
+.option .wrap > div:first-child{position:relative}
+.option .liste-bol{display:flex;align-items:center;gap:18px}
+.option .liste-bol .coches{flex:1;min-width:0}
+.option .bol-dessin{flex:none;width:190px;height:156px;transform:rotate(-6deg)}
+.option .prix{display:block!important;width:fit-content;margin-left:auto!important;margin-right:auto!important;text-align:center}
+@media (max-width:1100px){.option .bol-dessin{width:150px;height:123px}}
+@media (max-width:900px){.option .bol-dessin{width:120px;height:99px}}
+@media (max-width:480px){.option .liste-bol{gap:6px}.option .bol-dessin{width:84px;height:69px}}
 .option .detail-sup a{color:var(--olive);text-decoration:underline;text-underline-offset:3px}
-.option .pola{--r:3deg;max-width:380px;margin:0 auto}
-.option .pola .cadre{--ar:4/3;display:block;position:relative}
-.option .pola .cadre img{position:absolute;inset:0}
-@media (max-width:900px){.option .wrap{grid-template-columns:1fr;gap:26px}.option .pola{max-width:300px}}
+.option .pola{--r:3deg;max-width:300px;margin:0 auto;cursor:default}
+.option .pola.revele.vu{transform:rotate(var(--r))}
+.option .pola .cadre{--ar:9/16;display:block;position:relative}
+.option .pola .cadre video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:900px){.option .wrap{grid-template-columns:1fr;gap:26px}.option .pola{max-width:230px}}
 </style>
 <section class="option" id="option">
   <div class="wrap">
     <div class="revele">
-      <h2>Les petits plaisirs en plus.</h2>
+      <h2>Les petits plaisirs.</h2>
       <p class="main">pendant votre séjour</p>
-      <p class="en-sup">En option, en supplément du séjour</p>
+      <p class="en-sup">En supplément</p>
+      <div class="liste-bol">
       <ul class="coches">
-        <li><span>Hammam privatisé<small>à la séance, rien que pour vous</small></span></li>
-        <li><span>Spa extérieur privatisé le soir<small>du 15 juin au 15 septembre, avec une collation</small></span></li>
-        <li><span>Séance de sonothérapie en plein air<small>en solo ou en duo, au son des bols chantants et du gong</small></span></li>
-      </ul>
-      <p class="prix">−15&nbsp;% pour les voyageurs de la location</p>
-      <p class="petit-sup">Sur réservation auprès de moi, à régler en plus de la location.</p>
+          <li><span>Hammam privatisé<small>à la séance, rien que pour vous</small></span></li>
+          <li><span>Spa extérieur privatisé le soir<small>du 15 juin au 15 septembre, avec une collation</small></span></li>
+          <li><span>Séance de sonothérapie en plein air<small>en solo ou en duo, au son des bols chantants et du gong</small></span></li>
+        </ul>
+        <svg class="bol-dessin" aria-hidden="true"><use href="#bol-enfant"/></svg>
+      </div>
+      <p class="prix">−15&nbsp;% pour les voyageurs de la location, à voir directement avec moi</p>
+    </div>
+    <div class="film-zone revele">
+      <div class="film"><video src="spa-nocturne-location.mp4" poster="spa-nocturne-location.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Le spa extérieur, le soir"></video></div>
+      <p class="film-leg">le spa, le soir</p>
       <p class="detail-sup">Le détail des prestations est sur <a href="https://villa144.com" target="_blank" rel="noopener">villa144.com&nbsp;↗</a></p>
     </div>
-    <button type="button" class="pola revele" data-grand="spa-nocturne-option"><span class="cadre"><img src="spa-nocturne-option%20%2814%29.jpg" srcset="spa-nocturne-option%20%2814%29.jpg 720w, spa-nocturne-option.jpg 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Le spa du jardin et la paillote éclairés la nuit" loading="lazy"></span><span class="main">le spa, le soir</span></button>
   </div>
 </section>
 
@@ -829,7 +921,7 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
   .appel{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;transition:transform .3s}
   .appel.cache{transform:translateY(140%)}
   .appel a{flex:1;text-align:center;padding:14px;border-radius:999px;background:var(--brique);color:#fff;text-decoration:none;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-  .appel a+a{background:var(--olive)}
+  .appel a+a{background:#25D366}
   footer{padding:20px 0 22px}
 }
 </style>
@@ -918,13 +1010,17 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
 </section>
 
 <style>
-.contact{background:var(--olive);color:#f6ecd6;padding:46px 0 50px;text-align:center}
-.contact h2{color:#fff;font-size:clamp(1.9rem,3.4vw,2.6rem)}
-.contact h2 + p.main{color:var(--soleil)}
-.contacts{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;margin-top:20px;padding:0}
-.contacts a{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.1rem;text-decoration:none}
-.contacts a:hover span{text-decoration:underline;text-underline-offset:4px}
-.contacts svg{width:30px;height:30px;flex:none}
+.contact{background:var(--papier2);color:var(--encre);padding:46px 0 50px;text-align:center}
+.contact h2{color:var(--brique)}
+.contact h2 + p.main{color:var(--brique)}
+.contacts{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 18px;margin-top:22px;padding:0}
+.contacts a{display:inline-flex;align-items:center;justify-content:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 6px 0 rgba(0,0,0,.14);min-width:230px}
+.contacts .c-tel{background:var(--brique)}
+.contacts .c-wa{background:#25D366}
+.contacts .c-mail{background:var(--olive)}
+.contacts a:active{transform:translateY(2px)}
+.contacts a:hover{filter:brightness(1.06)}
+.contacts svg{width:24px;height:24px;flex:none}
 @media (max-width:600px){.contacts{flex-direction:column;align-items:center;gap:16px}.contacts a{font-size:1rem}}
 </style>
 <section class="contact" id="contact">
@@ -932,9 +1028,9 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
     <h2>Contact</h2>
     <p class="main">une question, une envie : je vous réponds</p>
     <ul class="contacts">
-      <li><a href="tel:+33770067568"><svg viewBox="0 0 32 32" fill="none" stroke="#f2b53a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 L13 4 L15 10 L12 12.5 C13.5 16 16 18.5 19.5 20 L22 17 L28 19 L28 23 C28 25.5 26 27.5 23.5 27.5 C13.5 27 5 18.5 4.5 8.5 C4.5 6 6.5 4 9 4 Z"/></svg><span>07&nbsp;70&nbsp;06&nbsp;75&nbsp;68</span></a></li>
-      <li><a href="https://wa.me/33770067568" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="none" stroke="#f2b53a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 27 L6.8 21.5 C5.6 19.6 5 17.6 5 15.5 C5 9.2 10 4.5 16 4.5 C22 4.5 27 9.2 27 15.5 C27 21.8 22 26.5 16 26.5 C13.9 26.5 12 26 10.4 25 Z"/><path d="M12 11.5 C12 15.5 15.5 19.5 20 20 L21.5 18 L19 16.8 L17.8 17.8 C16.2 17 15 15.8 14.2 14.2 L15.2 13 L14 10.5 Z"/></svg><span>WhatsApp</span></a></li>
-      <li><a href="mailto:alinethierry83@gmail.com"><svg viewBox="0 0 32 32" fill="none" stroke="#f2b53a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="M5 9 L16 17.5 L27 9"/></svg><span>alinethierry83@gmail.com</span></a></li>
+      <li><a class="c-tel" href="tel:+33770067568"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 L13 4 L15 10 L12 12.5 C13.5 16 16 18.5 19.5 20 L22 17 L28 19 L28 23 C28 25.5 26 27.5 23.5 27.5 C13.5 27 5 18.5 4.5 8.5 C4.5 6 6.5 4 9 4 Z"/></svg><span>Appeler le 07&nbsp;70&nbsp;06&nbsp;75&nbsp;68</span></a></li>
+      <li><a class="c-wa" href="https://wa.me/33770067568" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 27 L6.8 21.5 C5.6 19.6 5 17.6 5 15.5 C5 9.2 10 4.5 16 4.5 C22 4.5 27 9.2 27 15.5 C27 21.8 22 26.5 16 26.5 C13.9 26.5 12 26 10.4 25 Z"/><path d="M12 11.5 C12 15.5 15.5 19.5 20 20 L21.5 18 L19 16.8 L17.8 17.8 C16.2 17 15 15.8 14.2 14.2 L15.2 13 L14 10.5 Z"/></svg><span>Écrire sur WhatsApp</span></a></li>
+      <li><a class="c-mail" href="mailto:alinethierry83@gmail.com"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="M5 9 L16 17.5 L27 9"/></svg><span>Envoyer un e-mail</span></a></li>
     </ul>
   </div>
 </section>
@@ -1001,7 +1097,7 @@ dialog#loupe::backdrop{background:rgba(30,22,16,.88)}
     const m = document.getElementById('mots');
     const ouvert = m.classList.toggle('tout');
     bPlus.setAttribute('aria-expanded', String(ouvert));
-    bPlus.textContent = ouvert ? 'Voir moins d\'avis' : 'Lire d\'autres avis';
+    bPlus.textContent = ouvert ? 'Voir moins d\'avis' : 'Lire d\'autres avis, disponibles sur Airbnb';
   });
 
   /* Corde à linge */
@@ -1028,7 +1124,7 @@ dialog#loupe::backdrop{background:rgba(30,22,16,.88)}
   };
   document.addEventListener('click', (e) => {
     const cible = e.target.closest('[data-grand]');
-    if (!cible) return;
+    if (!cible || cible.closest('.pile')) return;
     const vus = new Set();
     liste = [];
     document.querySelectorAll('[data-grand]').forEach(el => {
@@ -1151,6 +1247,53 @@ dialog#loupe::backdrop{background:rgba(30,22,16,.88)}
     }
   });
 }
+
+(() => {
+  const pile = document.getElementById('pile'); if (!pile) return;
+  const cartes = [...pile.querySelectorAll('.pola')];
+  const R = [-3, 4, -6, 2.5, -1.5, 5.5, -4.5, 3];
+  let ordre = cartes.map((c, i) => i); /* ordre[0] = photo du dessus */
+  const compte = document.getElementById('pileCompte');
+  let occupe = false;
+  const placer = () => {
+    ordre.forEach((ci, pos) => {
+      const c = cartes[ci];
+      c.style.zIndex = String(cartes.length - pos);
+      c.style.setProperty('--r', (pos === 0 ? R[ci % R.length] * .4 : R[ci % R.length]) + 'deg');
+      c.setAttribute('aria-hidden', pos === 0 ? 'false' : 'true');
+      c.tabIndex = pos === 0 ? 0 : -1;
+    });
+    compte.textContent = (ordre[0] + 1) + ' / ' + cartes.length;
+  };
+  const suivante = () => {
+    if (occupe) return; occupe = true;
+    const haut = cartes[ordre[0]];
+    haut.classList.add('part');
+    setTimeout(() => {
+      ordre.push(ordre.shift());
+      haut.classList.remove('part');
+      placer(); occupe = false;
+    }, 420);
+  };
+  const precedente = () => {
+    if (occupe) return; occupe = true;
+    ordre.unshift(ordre.pop());
+    const c = cartes[ordre[0]];
+    c.classList.add('arrive'); placer();
+    requestAnimationFrame(() => requestAnimationFrame(() => { c.classList.remove('arrive'); setTimeout(() => { occupe = false; }, 420); }));
+  };
+  pile.addEventListener('click', (e) => { e.stopPropagation(); suivante(); });
+  let x0 = null;
+  pile.addEventListener('pointerdown', (e) => { x0 = e.clientX; });
+  pile.addEventListener('pointerup', (e) => {
+    if (x0 === null) return; const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { pile.dataset.glisse = '1'; dx < 0 ? suivante() : precedente(); setTimeout(() => { delete pile.dataset.glisse; }, 50); }
+  });
+  pile.addEventListener('click', (e) => { if (pile.dataset.glisse) e.stopImmediatePropagation(); }, true);
+  document.querySelector('.pile-suiv').addEventListener('click', suivante);
+  document.querySelector('.pile-prec').addEventListener('click', precedente);
+  placer();
+})();
 </script>
 </body>
 </html>
