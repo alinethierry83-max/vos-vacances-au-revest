@@ -129,6 +129,26 @@ section{padding:96px 0;position:relative}
 .option .film-leg{text-align:center;font-family:var(--main);font-size:1.4rem;color:var(--brique);margin-top:14px}
 @media (max-width:900px){.option .film-zone{max-width:230px}}
 </style>
+<style>
+/* retouches téléphone 19/12 */
+@media (max-width:700px){
+  .logo{flex:1 1 auto;min-width:0;gap:8px!important}
+  .logo svg{width:50px!important;height:50px!important}
+  .logo .nom{font-size:1.5rem!important}
+  .top .btn-dispo{font-size:.74rem!important;padding:.45em .8em!important;margin-left:8px}
+  .moment{flex:0 0 165px!important}
+  .moment .heure{font-size:1.3rem;margin-top:8px}
+  .moment .pola .main{font-size:1rem!important}
+  .moment .pince{height:26px;margin-top:-18px}
+  .maison .tete > div:first-child{display:flex;flex-direction:column}
+  .maison .tete > div:first-child > h2,.maison .tete > div:first-child > .main{order:-2}
+  .maison .maison-dessin{order:-1;margin:0 auto 6px 0!important}
+  .famille-dessin{margin:14px 0 0 auto!important}
+}
+@media (max-width:370px){.logo svg{width:42px!important;height:42px!important}.logo .nom{font-size:1.3rem!important}}
+.seul-tel{display:none}
+@media (max-width:900px){.seul-tel{display:block}.seul-ordi{display:none}.option .detail-sup.seul-tel{text-align:center;margin-top:8px}}
+</style>
 </head>
 <body>
 
@@ -252,9 +272,10 @@ section{padding:96px 0;position:relative}
       <span class="nom"><span class="l1">Vos vacances</span> <span class="l2">au Revest</span></span>
     </a>
     <nav aria-label="Menu">
-      <a href="#dehors">Piscine</a>
-      <a href="#maison">La maison</a>
+      <a href="#dehors">La piscine</a>
+      <a href="#maison">Le logement</a>
       <a href="#animaux">Les animaux</a>
+      <a href="#autour">Les environs</a>
       <a href="#pratique">Infos</a>
     </nav>
     <div class="top-boutons"><a href="#calendrier" class="bouton btn-dispo">Disponibilités</a></div>
@@ -305,14 +326,13 @@ section{padding:96px 0;position:relative}
 <section class="hero" aria-label="Présentation">
   <div class="wrap">
     <div>
-      <h1>Pour des vacances <span class="r">réussies.</span></h1>
+      <h1>Votre été au pied des montagnes.</h1>
       <div class="intro">
         <p class="accroche main">La montagne pour horizon, la nature pour décor…</p>
-        <p>Au Revest-les-Eaux, à l'écart de l'agitation estivale, découvrez une maison pour prendre le temps de vivre.</p>
-        <p>Le matin, vous vous réveillez face à la montagne, entourés de nature. Les journées s'organisent au gré de vos envies : partager de bons moments en famille ou entre amis, profiter des plages environnantes, ou simplement ne rien faire.</p>
-        <p class="lignes">Un lieu où vous vous sentirez bien, tout simplement.</p>
+        <p>Au Revest-les-Eaux, découvrez un rez-de-villa indépendant pour 6 personnes, à l'écart de l'agitation estivale.</p>
+        <p>Commencez la journée face aux montagnes, profitez de la piscine, partagez un déjeuner sous le pin ou partez à la découverte des plages et des villages du Var. De retour à la maison, retrouvez le calme du domaine et savourez les longues soirées d'été sur la terrasse.</p>
       </div>
-      <p class="direct-hero"><strong>En direct, c'est moins cher.</strong> Même maison, même accueil, sans frais de plateforme. <span class="a-partir">À partir de 1&nbsp;150&nbsp;€ la semaine</span></p>
+      <p class="direct-hero"><strong>En direct, c'est moins cher.</strong> Même logement, même accueil, sans frais de plateforme. <span class="a-partir">À partir de 1&nbsp;150&nbsp;€ la semaine</span></p>
     </div>
     <div class="droite">
       <svg class="soleil-haut" aria-hidden="true"><use href="#soleil-enfant"/></svg>
@@ -371,9 +391,10 @@ section{padding:96px 0;position:relative}
       <button type="button" class="blob" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" data-grand="table-terrasse-dressee" aria-label="Agrandir : les repas sous le pin, face à la montagne"><img src="table-terrasse-dressee%20%285%29.jpg" srcset="table-terrasse-dressee%20%285%29.jpg 720w, table-terrasse-dressee.jpg 1600w" sizes="(max-width:900px) 92vw, 600px" alt="La table dressée sur la terrasse à balustres, face à la montagne" loading="lazy"></button>
     </div>
     <div class="revele">
-      <h2 class="rouge">Se retrouver en famille ou entre amis.</h2>
+      <h2 class="rouge">Des vacances à partager.</h2>
       <p class="main">l'esprit de la maison</p>
-      <p>Prendre le temps. Le temps de jouer, de manger ensemble, de s'amuser. Passer de la piscine aux animaux, refaire le monde à l'ombre du pin, et faire traîner la soirée sur la terrasse éclairée.</p>
+      <p>En famille ou avec votre groupe d'amis, retrouvez le plaisir des moments simples : les baignades, les jeux, les repas à l'ombre du pin et les soirées qui se prolongent sur la terrasse éclairée.</p>
+      <p>Entre une rencontre avec les animaux du domaine et un après-midi à la piscine, profitez de vos vacances à votre rythme.</p>
     </div>
   </div>
 </section>
@@ -418,9 +439,9 @@ section{padding:96px 0;position:relative}
 <section class="journee" id="journee">
   <div class="wrap tete">
     <div>
-      <h2>Une journée ici</h2>
-      <p class="main">une journée typique</p>
-      <p>Du petit déjeuner au bord de la piscine au spa à la nuit tombée, voici à quoi ressemblent les journées d'été à la maison.</p>
+      <h2>Une journée d'été au Revest.</h2>
+      <p class="main">à chacun son rythme</p>
+      <p>Voici quelques idées pour profiter du domaine tout au long de la journée.</p>
     </div>
     <div class="fleches">
       <button type="button" id="j-prec" aria-label="Moment précédent">←</button>
@@ -432,11 +453,11 @@ section{padding:96px 0;position:relative}
     <div class="rail" id="rail" tabindex="0" aria-label="Les moments de la journée">
       <svg class="fil2" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path d="M-200 6 C-60 16 30 26 83 29 S200 42 250 43 S370 53 417 53 S530 52 583 51 S700 42 750 39 S860 30 917 27 S1080 14 1200 6" fill="none" stroke="#d9c39a" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
       <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="plateau-piscine"><span class="cadre" style="aspect-ratio:4/3"><img src="plateau-piscine%20%2817%29.jpg" alt="Un plateau avec du thé et des pâtisseries, posé au bord de la piscine au soleil" loading="lazy"></span><span class="heure">9 h</span><span class="main">petit déjeuner au bord de la piscine</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="enfants-chevre-blanche"><span class="cadre"><img src="enfants-chevre-blanche%20%287%29.jpg" alt="Deux enfants donnent à manger à une chèvre, les lamas derrière" loading="lazy" style="object-position:0% center"></span><span class="heure">10 h</span><span class="main">le repas des animaux</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="terrasse-table-montagne"><span class="cadre"><img src="terrasse-table-montagne%20%281%29.jpg" alt="La grande table de la terrasse sous le pin, face à la montagne" loading="lazy"></span><span class="heure">12 h 30</span><span class="main">déjeuner à l'ombre du pin</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="piscine-transat"><span class="cadre"><img src="piscine-transat%20%2818%29.jpg" alt="Allongée sur un transat au bord de la piscine" loading="lazy"></span><span class="heure">14 h</span><span class="main">baignade et sieste</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="barbecue"><span class="cadre"><img src="barbecue%20%2812%29.jpg" alt="Le barbecue à gaz au bord de la terrasse" loading="lazy"></span><span class="heure">20 h</span><span class="main">grillade du soir</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="spa-nuit-maison"><span class="cadre"><img src="spa-nuit-maison%20%2810%29.jpg" alt="Le spa extérieur la nuit, eau éclairée et jeux de lumière sur la maison" style="object-position:center 62%" loading="lazy"></span><span class="heure">22 h</span><span class="main">spa (en option)</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="enfants-chevre-blanche"><span class="cadre"><img src="enfants-chevre-blanche%20%287%29.jpg" alt="Deux enfants donnent à manger à une chèvre, les lamas derrière" loading="lazy" style="object-position:0% center"></span><span class="heure">10 h</span><span class="main">rendez-vous avec les animaux</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="terrasse-table-montagne"><span class="cadre"><img src="terrasse-table-montagne%20%281%29.jpg" alt="La grande table de la terrasse sous le pin, face à la montagne" loading="lazy"></span><span class="heure">12 h 30</span><span class="main">déjeuner sous le pin</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="piscine-transat"><span class="cadre"><img src="piscine-transat%20%2818%29.jpg" alt="Allongée sur un transat au bord de la piscine" loading="lazy"></span><span class="heure">14 h</span><span class="main">baignade ou sieste</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="barbecue"><span class="cadre"><img src="barbecue%20%2812%29.jpg" alt="Le barbecue à gaz au bord de la terrasse" loading="lazy"></span><span class="heure">20 h</span><span class="main">dîner autour du barbecue</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="spa-nuit-maison"><span class="cadre"><img src="spa-nuit-maison%20%2810%29.jpg" alt="Le spa extérieur la nuit, eau éclairée et jeux de lumière sur la maison" style="object-position:center 62%" loading="lazy"></span><span class="heure">22 h</span><span class="main">spa sous les étoiles (en option)</span></button></article>
     </div>
   </div>
 </section>
@@ -478,10 +499,10 @@ section{padding:96px 0;position:relative}
 <section class="dehors" id="dehors">
   <div class="wrap">
     <div class="tete revele">
-      <h2>Farniente au bord de la piscine.</h2>
+      <h2>Une piscine rien que pour vous.</h2>
       <p class="main">la vie au grand air</p>
-      <p>Nichée dans un écrin de verdure, entourée de trois montagnes, la piscine profite d'une vue dégagée et d'un plein soleil toute la journée. Elle est <b class="surligne">à votre usage exclusif et sans vis-à-vis</b> pendant tout votre séjour, avec transats et parasols à votre disposition.</p>
-        <p>Son eau est traitée au sel, automatiquement : elle reste toujours limpide.</p>
+      <p>Au cœur d'un paysage de montagnes, profitez d'une <b class="surligne">piscine privée, sans vis-à-vis</b> et bien exposée au soleil. Réservée à votre logement pendant toute la durée de votre séjour, elle invite aux baignades en famille et aux moments de farniente sur les transats.</p>
+        <p>Parasols à disposition et eau traitée au sel.</p>
     </div>
     <div class="album">
       <div class="grand revele"><button type="button" class="blob" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" data-grand="piscine-revest-les-eaux" aria-label="Agrandir : la piscine privée face à la montagne"><img src="piscine-revest-les-eaux%20%2819%29.jpg" srcset="piscine-revest-les-eaux%20%2819%29.jpg 720w, piscine-revest-les-eaux.jpg 1600w" sizes="(max-width:900px) 92vw, 700px" alt="La piscine, le parasol, les transats et le portillon dans le mur rouge, face à la montagne" loading="lazy"></button></div>
@@ -489,9 +510,10 @@ section{padding:96px 0;position:relative}
         <div class="papier-ligne">
           <h3>Une piscine pensée pour les familles</h3>
           <ul>
-            <li>Clôturée tout autour <small>(bassin fermé)</small></li>
+            <li>Espace piscine entièrement clôturé</li>
             <li>Portillon à fermeture sécurisée</li>
             <li>Baignade jusqu'à 21&nbsp;h</li>
+            <li>Transats et parasols à disposition</li>
           </ul>
         </div>
       </div>
@@ -505,6 +527,8 @@ section{padding:96px 0;position:relative}
 <style>
 .maison .tete{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:start;margin-bottom:44px}
 .coches{list-style:none}
+.maison .equip h3{font-family:var(--main);font-weight:500;font-size:1.45rem;color:var(--brique);margin:14px 0 2px}
+.maison .equip h3:first-child{margin-top:0}
 .coches li{display:flex;gap:10px;padding:4px 0;font-weight:600}
 .coches li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--olive);color:#fff;font-size:.78rem;display:grid;place-items:center;margin-top:2px;font-weight:800}
 .maison .avec-maison{position:relative}
@@ -530,25 +554,39 @@ section{padding:96px 0;position:relative}
   <div class="wrap">
     <div class="tete">
       <div class="revele">
-        <h2 class="rouge">Comme à la maison.</h2>
+        <h2 class="rouge">Comme à la maison, mais en vacances.</h2>
         <p class="main">votre chez-vous de l'été</p>
-        <p>Un rez-de-villa indépendant pour 6 personnes, avec son entrée privée, son accès direct et sans vis-à-vis.</p>
+        <p>Vous disposez d'un rez-de-villa indépendant pouvant accueillir jusqu'à 6 personnes, avec votre propre entrée, un accès direct et des espaces de vie sans vis-à-vis.</p>
+        <p>Tout est prévu pour que vous puissiez vous installer confortablement dès votre arrivée.</p>
         <svg class="maison-dessin" aria-hidden="true"><use href="#maison-enfant"/></svg>
       </div>
-      <ul class="coches revele">
-        <li>Cuisine équipée ouverte sur le séjour : plaques de cuisson, four micro-ondes combiné, lave-vaisselle, grand réfrigérateur avec un vrai congélateur, cafetières Nespresso et Dolce Gusto</li>
-        <li>2 chambres avec lit double (140), et dans le séjour un canapé convertible deux places, un vrai couchage</li>
-        <li>Draps et serviettes de toilette fournis (pensez à vos serviettes de piscine), grande penderie dans chaque chambre</li>
-        <li>Salle de bain avec meuble double vasque et lave-linge</li>
-        <li>Murs de pierre épais qui gardent la fraîcheur, ventilateur dans chaque pièce</li>
-        <li><span><b class="surligne">Netflix et Canal+ offerts</b>, Wi-Fi par la fibre</span></li>
-        <li>Grand étendoir extérieur</li>
-        <li>Table intérieure relevable pour dîner à six</li>
-        <li>Grande terrasse éclairée le soir, pour en profiter jusque tard dans la nuit</li>
-        <li>Barbecue à gaz à côté de la terrasse</li>
-        <li>Lit bébé et chaise haute à disposition, gratuitement</li>
-        <li>2 places de parking privées, portail électrique</li>
-      </ul>
+      <div class="equip revele">
+        <h3>Pour cuisiner et partager</h3>
+        <ul class="coches">
+          <li>Cuisine équipée ouverte sur le séjour : plaques de cuisson, four micro-ondes combiné, lave-vaisselle, grand réfrigérateur avec congélateur, cafetières Nespresso et Dolce Gusto</li>
+          <li>Table relevable pour prendre les repas à six</li>
+        </ul>
+        <h3>Pour dormir et se reposer</h3>
+        <ul class="coches">
+          <li>Deux chambres avec lit double de 140&nbsp;cm et grande penderie</li>
+          <li>Canapé convertible deux places dans le séjour, un véritable couchage</li>
+          <li>Draps et serviettes de toilette fournis, pensez simplement à vos serviettes de piscine</li>
+        </ul>
+        <h3>Pour votre confort au quotidien</h3>
+        <ul class="coches">
+          <li>Salle de bain avec double vasque et lave-linge</li>
+          <li>Murs de pierre épais qui préservent la fraîcheur, ventilateur dans chaque pièce</li>
+          <li><span>Wi-Fi par la fibre, <b class="surligne">Netflix et Canal+ offerts</b></span></li>
+          <li>Grand étendoir extérieur</li>
+          <li>Lit bébé et chaise haute à disposition, gratuitement</li>
+        </ul>
+        <h3>Pour profiter du grand air</h3>
+        <ul class="coches">
+          <li>Grande terrasse éclairée en soirée</li>
+          <li>Barbecue à gaz à côté de la terrasse</li>
+          <li>Deux places de parking privées, avec portail électrique</li>
+        </ul>
+      </div>
     </div>
     <div class="pile-zone revele">
     <div class="pile" id="pile" aria-label="Photos de la maison : touchez pour voir la suivante">
@@ -590,7 +628,7 @@ section{padding:96px 0;position:relative}
       <strong class="note">4,88<small style="font-size:.4em">/5</small></strong>
       <div>
         <span class="etoiles" aria-hidden="true">★★★★★</span>
-        <p style="margin-top:4px"><b>77 avis Airbnb, Superhôte depuis 6 ans.</b> Les voyageurs parlent surtout de l'accueil, de la piscine, du calme et de la vue.</p>
+        <p style="margin-top:4px"><b>77 avis Airbnb, Superhôte depuis 6 ans.</b> Au fil des étés, j'ai eu le plaisir d'accueillir de nombreuses familles et groupes d'amis : voici quelques-uns de leurs témoignages.</p>
       </div>
     </div>
     <div class="mots revele" id="mots">
@@ -612,7 +650,7 @@ section{padding:96px 0;position:relative}
       <figure class="plus"><blockquote>Le cadre était parfait, apaisant, mention spéciale pour les animaux, les enfants ont adoré, et surtout très propre. Hôte très agréable et chaleureuse. Nous reviendrons avec certitude.</blockquote><figcaption>Djamilla, juillet 2022</figcaption></figure>
       <figure class="plus"><blockquote>L'endroit est idyllique et idéal avec de jeunes enfants. […] Nous avons davantage passé de temps dehors, entre la belle piscine, la belle terrasse ombragée et l'immense espace extérieur avec les chèvres, les lamas et les poules. […] La propriétaire est très accueillante, accommodante et discrète.</blockquote><figcaption>Anne-Marie, juin 2022</figcaption></figure>
     </div>
-    <p class="encore"><button type="button" class="bouton ligne" id="plus-avis" aria-expanded="false">Lire d'autres avis, disponibles sur Airbnb</button></p>
+    <p class="encore"><button type="button" class="bouton ligne" id="plus-avis" aria-expanded="false">Lire d'autres avis sur Airbnb</button></p>
   </div>
 </section>
 
@@ -635,10 +673,10 @@ section{padding:96px 0;position:relative}
   <div class="wrap">
     <div class="revele">
       <h2 class="rouge">Des voisins à plumes et à poils.</h2>
-      <p class="main">chèvres, poules et lamas</p>
-      <p>Les animaux font partie de notre quotidien. Chèvres, poules et lamas vivent en liberté sur le domaine et entretiennent une partie des 16&nbsp;000&nbsp;m² par éco-pâturage, au milieu des oliviers, des amandiers et des pins.</p>
-      <p>Petits et grands peuvent les observer, et donner certains fruits ou légumes aux chèvres et aux poules, avec mon accord.</p>
-      <p class="regle">Pour votre sécurité et la tranquillité des animaux, l'accès aux enclos est réservé aux visites programmées à l'avance avec moi.</p>
+      <p class="main">des rencontres qui font partie des vacances</p>
+      <p>Au détour d'un olivier, vous apercevrez peut-être une chèvre, un lama ou quelques poules. Les animaux font partie de notre quotidien : ils vivent en liberté sur le domaine, au milieu des oliviers, des amandiers et des pins, et participent à l'entretien d'une partie de ses 16&nbsp;000&nbsp;m² grâce à l'écopâturage.</p>
+      <p>Petits et grands peuvent prendre le temps de les observer et, avec mon accord, proposer certains fruits ou légumes aux chèvres et aux poules.</p>
+      <p class="regle">Pour respecter leur tranquillité et votre sécurité, les visites dans les enclos se font avec moi, sur rendez-vous.</p>
     </div>
     <div class="trio revele">
       <button type="button" class="pola scotch" data-grand="chevre-domaine"><span class="cadre"><img src="chevre-domaine%20%284%29.jpg" alt="Une chèvre du domaine sur les rochers" loading="lazy"></span><span class="main">une habitante ♡</span></button>
@@ -699,8 +737,9 @@ section{padding:96px 0;position:relative}
 <section class="autour" id="autour">
   <div class="wrap">
     <h2>Entre montagnes et Méditerranée.</h2>
-    <p class="main">dans le Var, à 8 km de Toulon</p>
-    <p style="max-width:46em">Nous sommes dans le Var, au Revest-les-Eaux. Le village est à moins de 5 minutes en voiture, et Toulon à 8&nbsp;km. Là où deux montagnes se croisent, la mer et la rade de Toulon se dévoilent depuis le domaine.</p>
+    <p class="main">le charme d'un village provençal, à 8 km de Toulon</p>
+    <p style="max-width:46em">Situé au Revest-les-Eaux, le domaine bénéficie d'un cadre naturel, à moins de 5 minutes en voiture du cœur du village. Depuis la propriété, la mer et la rade de Toulon se dévoilent au loin, entre deux montagnes.</p>
+    <p style="max-width:46em">Entre plages méditerranéennes, villages provençaux, marchés et promenades en pleine nature, découvrez toutes les possibilités qu'offre le Var.</p>
     <div class="ou-rade">
     <div class="ou revele">
       <figure><svg class="carte-fr" viewBox="0 0 305 260" role="img" aria-label="Carte du littoral méditerranéen : Le Revest-les-Eaux, dans le Var, à 8 km de Toulon, entre Marseille et Nice">
@@ -724,11 +763,11 @@ section{padding:96px 0;position:relative}
     </div>
     <h3 class="a-faire revele">À faire autour de Toulon</h3>
     <div class="lieux revele">
-      <div><span class="pastille">à 5 min en voiture</span><svg class="illu-village" viewBox="0 0 400 300" role="img" aria-label="Dessin au crayon du village du Revest-les-Eaux : les maisons en gradins sur son rocher, la tour médiévale, l'église, le mont Caume et le lac"><use href="#revest" width="400" height="300"/></svg><h3>Le village du Revest</h3><p>Perché sur son rocher au pied du mont Caume, il domine le lac. Une jolie balade à pied entre la tour médiévale du XIII<sup>e</sup>&nbsp;siècle, l'église Saint-Christophe, les ruelles en pente, la boulangerie et les restaurants, avant une promenade au bord du lac de Dardennes.</p></div>
-      <div><span class="pastille">20 min en voiture</span><h3>La plage du Mourillon</h3><p>La plage la plus proche, à 10&nbsp;km : du sable, des pelouses à l'ombre des palmiers et une grande promenade au bord de l'eau.</p></div>
-      <div><span class="pastille">centre de Toulon</span><h3>Le marché provençal</h3><p>Sur le cours Lafayette, du mardi au dimanche, le matin : fruits, légumes, fleurs et produits de Provence sur près d'un kilomètre.</p></div>
-      <div><span class="pastille">Toulon</span><h3>Le téléphérique et le zoo du mont Faron</h3><p>En quelques minutes, le téléphérique vous emmène au sommet du mont Faron. Là-haut, la vue sur la rade est magnifique, avec des sentiers et un parc animalier.</p></div>
-      <div><span class="pastille">La Seyne-sur-Mer</span><h3>La plage des Sablettes</h3><p>Une grande plage de sable et, l'été, son marché nocturne pour&nbsp;flâner&nbsp;le&nbsp;soir.</p></div>
+      <div><span class="pastille">à 5 min en voiture</span><svg class="illu-village" viewBox="0 0 400 300" role="img" aria-label="Dessin au crayon du village du Revest-les-Eaux : les maisons en gradins sur son rocher, la tour médiévale, l'église, le mont Caume et le lac"><use href="#revest" width="400" height="300"/></svg><h3>Le village du Revest</h3><p>Perché au pied du mont Caume, ce village provençal invite à flâner dans ses ruelles, à découvrir sa tour médiévale du XIII<sup>e</sup> siècle, son église Saint-Christophe et les abords du lac de Dardennes. Vous y trouverez également une boulangerie et des restaurants.</p></div>
+      <div><span class="pastille">20 min en voiture</span><h3>La plage du Mourillon</h3><p>À seulement 10&nbsp;km, profitez des plages de sable, des pelouses ombragées de palmiers et des promenades en bord de mer.</p></div>
+      <div><span class="pastille">centre de Toulon</span><h3>Le marché provençal</h3><p>Retrouvez les couleurs et les saveurs de la Provence sur le cours Lafayette, du mardi au dimanche matin.</p></div>
+      <div><span class="pastille">Toulon</span><h3>Le téléphérique et le zoo du mont Faron</h3><p>Empruntez le téléphérique pour découvrir un panorama exceptionnel sur la rade de Toulon, profiter des sentiers et visiter le parc animalier.</p></div>
+      <div><span class="pastille">La Seyne-sur-Mer</span><h3>La plage des Sablettes</h3><p>Une grande plage de sable pour les journées en famille, et un marché nocturne pour prolonger les soirées d'été.</p></div>
     </div>
     <div class="journee-loin revele">
       <h4>Plus loin, à la journée</h4>
@@ -757,7 +796,7 @@ section{padding:96px 0;position:relative}
 .frise li{position:relative;padding-bottom:18px}
 .frise li::before{content:"";position:absolute;left:-36px;top:.35em;width:18px;height:18px;border-radius:50%;background:var(--soleil);border:3px solid var(--papier2)}
 .frise strong{font-family:var(--titre);font-weight:800;font-variation-settings:"SOFT" 100,"opsz" 72;font-size:1.4rem;color:var(--brique);margin-right:8px}
-.histoire .signature{margin-top:10px;font-size:2rem}
+.histoire .signature{margin-top:10px}
 @media (max-width:900px){.histoire .wrap{grid-template-columns:1fr;gap:30px}}
 </style>
 <section class="histoire" id="histoire">
@@ -765,12 +804,12 @@ section{padding:96px 0;position:relative}
     <button type="button" class="pola coins revele" data-grand="terrasse-grand-pin"><span class="cadre"><img src="terrasse-grand-pin%20%2813%29.jpg" srcset="terrasse-grand-pin%20%2813%29.jpg 720w, terrasse-grand-pin.jpg 1600w" sizes="(max-width:900px) 90vw, 520px" alt="La grande terrasse à balustres sous le pin" loading="lazy"></span><span class="main">la grande terrasse sous le pin</span></button>
     <div class="revele">
       <span class="badge">Depuis 1961</span>
-      <h2 class="rouge">Une histoire de famille.</h2>
+      <h2 class="rouge">Une maison, une histoire de famille.</h2>
       <ol class="frise">
-        <li><strong>1961</strong>Mon grand-père construit la maison lui-même. Tout autour, ce n'est que pinèdes et garrigue.</li>
-        <li><strong>Années 70</strong>Deux incendies touchent la végétation alentour. La maison est épargnée, et depuis, nous prenons grand soin du terrain.</li>
-        <li><strong>2004</strong>Je quitte Paris pour vivre ici, auprès de la nature et des animaux.</li>
-        <li><strong>Aujourd'hui</strong>J'habite à l'étage. Je vous accueille personnellement à votre arrivée, puis je m'efface pour vous laisser profiter. Et si vous avez besoin de moi, je suis là.</li>
+        <li><strong>1961</strong>Mon grand-père construit cette maison de ses propres mains. À l'époque, elle est entourée de pinèdes et de garrigue.</li>
+        <li><strong>Années 70</strong>Deux incendies touchent la végétation environnante. La maison est épargnée. Depuis, nous accordons une attention particulière à l'entretien du terrain.</li>
+        <li><strong>2004</strong>Je quitte Paris pour venir vivre dans cette maison familiale, au milieu de la nature et des animaux.</li>
+        <li><strong>Aujourd'hui</strong>J'ai le plaisir de partager ce lieu avec des voyageurs venus y passer leurs vacances. J'habite à l'étage et vous accueille personnellement à votre arrivée. Je reste disponible si vous avez besoin de moi, tout en respectant pleinement votre intimité.</li>
       </ol>
       <p class="main signature">Au plaisir de vous accueillir, Aline</p>
       <svg class="famille-dessin" aria-hidden="true"><use href="#famille-enfant"/></svg>
@@ -796,9 +835,10 @@ section{padding:96px 0;position:relative}
   <svg class="deco fleur-g" aria-hidden="true"><use href="#fleur"/></svg>
   <svg class="deco fleur-d" aria-hidden="true"><use href="#fleur"/></svg>
   <div class="wrap">
-    <h2 class="revele">Vous venez voir vos proches au Revest ou à Toulon&nbsp;?</h2>
+    <h2 class="revele">Retrouvez vos proches, tout en gardant votre indépendance.</h2>
     <p class="main">en famille, mais chacun chez soi</p>
-    <p class="intro-p">Un mariage, un baptême, une fête de famille, ou des proches qui ne peuvent pas vous loger : beaucoup de nos voyageurs viennent une semaine auprès des leurs. Ici, vous êtes à deux pas de chez eux, avec votre indépendance. Et ce sont vos proches qui viennent vous retrouver : vous partagez les repas sur la terrasse et vous profitez ensemble de la piscine.</p>
+    <p class="intro-p">Vous avez de la famille ou des amis au Revest ou dans les environs de Toulon&nbsp;? À l'occasion d'un mariage, d'un baptême, d'une fête de famille ou simplement pour passer du temps avec eux, vous pouvez séjourner à proximité tout en conservant votre propre espace de vie.</p>
+    <p class="intro-p">Vos proches pourront également venir vous retrouver pour partager un repas sur la terrasse ou profiter d'un moment au bord de la piscine, dans le respect du calme des lieux.</p>
     <div class="chiffres revele">
       <div><strong>5 min</strong>en voiture jusqu'au village du Revest</div>
       <div><strong>8 km</strong>jusqu'à Toulon, son port et ses plages</div>
@@ -836,18 +876,19 @@ section{padding:96px 0;position:relative}
       <p class="en-sup">En supplément</p>
       <div class="liste-bol">
       <ul class="coches">
-          <li><span>Hammam privatisé<small>à la séance, rien que pour vous</small></span></li>
+          <li><span>Hammam privatisé<small>un espace entièrement privatisé pour votre séance</small></span></li>
           <li><span>Spa extérieur privatisé le soir<small>du 15 juin au 15 septembre, avec une collation</small></span></li>
-          <li><span>Séance de sonothérapie en plein air<small>en solo ou en duo, au son des bols chantants et du gong</small></span></li>
+          <li><span>Séance de sonothérapie en plein air<small>seul ou à deux, au son des bols chantants et du gong, au milieu de la nature</small></span></li>
         </ul>
         <svg class="bol-dessin" aria-hidden="true"><use href="#bol-enfant"/></svg>
       </div>
       <p class="prix">−15&nbsp;% pour les voyageurs de la location, à voir directement avec moi</p>
-      <p class="detail-sup">Le détail des prestations est sur <a href="https://villa144.com" target="_blank" rel="noopener">villa144.com&nbsp;↗</a></p>
+      <p class="detail-sup seul-ordi"><a href="https://villa144.com" target="_blank" rel="noopener">Découvrir les prestations sur villa144.com&nbsp;↗</a></p>
     </div>
     <div class="film-zone revele">
       <div class="film"><video src="spa-nocturne-location.mp4" poster="spa-nocturne-location.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Le spa extérieur, le soir"></video></div>
       <p class="film-leg">le spa, le soir</p>
+      <p class="detail-sup seul-tel"><a href="https://villa144.com" target="_blank" rel="noopener">Découvrir les prestations sur villa144.com&nbsp;↗</a></p>
     </div>
   </div>
 </section>
@@ -872,17 +913,17 @@ section{padding:96px 0;position:relative}
       <p class="main">avant de faire les valises</p>
     </div>
     <div>
-      <details open><summary>Quand et pour combien de temps réserver&nbsp;?</summary><p>À la semaine, du samedi au samedi, du 3 juillet au 28 août 2027. Les séjours de plusieurs semaines, jusqu'à un mois, sont les bienvenus. Voir le calendrier plus bas.</p></details>
-      <details><summary>Pouvons-nous recevoir nos proches&nbsp;?</summary><p>Oui, pour un repas ou un moment à la piscine, dans le respect du calme. Les invités du soir peuvent exceptionnellement se garer sur le parking. Si vous attendez du monde, dites-le-moi simplement.</p></details>
-      <details><summary>La mer se voit-elle vraiment&nbsp;?</summary><p>Oui, depuis le domaine, la mer et la rade de Toulon apparaissent au loin, entre deux montagnes.</p></details>
-      <details><summary>La piscine est-elle privée et sécurisée&nbsp;?</summary><p>Elle est à l'usage exclusif des locataires, sans vis-à-vis, clôturée et équipée d'un portillon à fermeture sécurisée. Sa profondeur va de 1,20&nbsp;m à 1,80&nbsp;m : pensez aux brassards pour les enfants qui ne savent pas nager. Baignade jusqu'à 21&nbsp;h.</p></details>
-      <details><summary>Est-ce adapté à une famille avec un bébé&nbsp;?</summary><p>Oui. Un lit bébé et une chaise haute sont à votre disposition, gratuitement. La piscine est clôturée, avec un portillon sécurisé, et des diffuseurs anti-moustiques sont fournis. Le supermarché et la pharmacie sont à 2 minutes en voiture.</p></details>
-      <details><summary>Les chiens et les chats sont-ils acceptés&nbsp;?</summary><p>Non, les animaux de compagnie ne sont pas acceptés, à cause des chèvres, des poules et des lamas qui vivent en liberté sur le domaine.</p></details>
-      <details><summary>Quelles sont les règles du domaine&nbsp;?</summary><p>Pas de fêtes ni de soirées bruyantes. Vous pouvez profiter de la terrasse tard le soir, en restant calme après 23&nbsp;h pour le voisinage. Barbecue sous surveillance, pas de bougies dehors. L'accès aux enclos des animaux est réservé aux visites programmées à l'avance avec moi.</p></details>
-      <details><summary>Quels sont les horaires d'arrivée et de départ&nbsp;?</summary><p>L'arrivée se fait à partir de 16&nbsp;h, et le départ au plus tard à 10&nbsp;h. Un dépôt de garantie de 500&nbsp;€ par chèque vous est demandé à l'arrivée : il n'est pas encaissé et vous est rendu au départ.</p></details>
-      <details><summary>Et si je dois annuler&nbsp;?</summary><p>Jusqu'à 30 jours avant votre arrivée, l'acompte vous est entièrement remboursé. À moins de 30 jours, il reste acquis, sauf si la semaine est relouée : dans ce cas, je vous le rembourse.</p></details>
-      <details><summary>Fait-il chaud dans la maison en été&nbsp;?</summary><p>La maison est construite en murs de pierre épais, qui gardent le rez-de-villa frais. Avec un ventilateur dans chaque pièce, elle reste agréable l'été. Pendant les quelques jours de canicule, il y fait plus chaud, comme partout dans le Var.</p></details>
-      <details><summary>Faut-il une voiture&nbsp;?</summary><p>Oui, la voiture est conseillée : le supermarché et la pharmacie sont à 2 minutes, les plages à 20 minutes, et les sorties de la région se font en voiture. En journée, la ligne 6 du bus va directement à Toulon, mais il n'y a pas de bus tard le soir pour rentrer.</p></details>
+      <details open><summary>Quand puis-je réserver et pour quelle durée&nbsp;?</summary><p>Le logement est disponible du 3 juillet au 28 août 2027, pour des séjours à la semaine, du samedi au samedi. Vous souhaitez rester plusieurs semaines, voire un mois&nbsp;? Vous êtes les bienvenus&nbsp;! Consultez le calendrier des disponibilités ci-dessous.</p></details>
+      <details><summary>Pouvons-nous inviter nos proches&nbsp;?</summary><p>Bien sûr&nbsp;! Vous pouvez les recevoir pour partager un repas ou profiter de la piscine, dans le respect de la tranquillité des lieux. Le parking peut exceptionnellement accueillir leurs véhicules en soirée. Il vous suffit de m'en informer au préalable.</p></details>
+      <details><summary>La mer est-elle visible depuis la propriété&nbsp;?</summary><p>Oui, vous pourrez apercevoir au loin la Méditerranée et la rade de Toulon, entre deux montagnes.</p></details>
+      <details><summary>La piscine nous est-elle réservée&nbsp;?</summary><p>Oui, elle est réservée aux locataires pendant leur séjour, sans vis-à-vis. Elle est entièrement clôturée et équipée d'un portillon à fermeture sécurisée. Sa profondeur varie de 1,20&nbsp;m à 1,80&nbsp;m, et la baignade est possible jusqu'à 21&nbsp;h. Pensez aux brassards pour les enfants qui ne savent pas nager.</p></details>
+      <details><summary>Le logement est-il adapté aux jeunes enfants&nbsp;?</summary><p>Oui, un lit bébé et une chaise haute sont mis gratuitement à votre disposition. Des diffuseurs anti-moustiques sont également fournis. Vous trouverez un supermarché et une pharmacie à deux minutes en voiture.</p></details>
+      <details><summary>Puis-je venir avec mon animal de compagnie&nbsp;?</summary><p>Pour préserver la tranquillité des chèvres, des poules et des lamas qui vivent sur le domaine, les animaux de compagnie ne sont pas acceptés.</p></details>
+      <details><summary>Quelles sont les règles de vie sur le domaine&nbsp;?</summary><p>Afin de préserver le calme des lieux et du voisinage, les fêtes et les soirées bruyantes ne sont pas autorisées. Vous pouvez profiter de la terrasse tard dans la soirée, en veillant à rester discrets après 23&nbsp;h. Pour des raisons de sécurité, le barbecue reste sous surveillance et les bougies ne sont pas autorisées à l'extérieur. Les visites des enclos des animaux se font avec moi, sur rendez-vous.</p></details>
+      <details><summary>À quelle heure pouvons-nous arriver et repartir&nbsp;?</summary><p>Je vous accueille à partir de 16&nbsp;h le jour de votre arrivée. Le logement est à libérer au plus tard à 10&nbsp;h le jour de votre départ. Un dépôt de garantie de 500&nbsp;€ par chèque vous sera demandé à votre arrivée : il ne sera pas encaissé et vous sera restitué au départ.</p></details>
+      <details><summary>Quelles sont les conditions d'annulation&nbsp;?</summary><p>Votre acompte est intégralement remboursé si vous annulez jusqu'à 30 jours avant votre arrivée. Passé ce délai, l'acompte est conservé, sauf si je parviens à relouer votre semaine : dans ce cas, il vous est remboursé.</p></details>
+      <details><summary>Le logement reste-t-il frais en été&nbsp;?</summary><p>Les murs de pierre épais permettent de conserver une certaine fraîcheur à l'intérieur du rez-de-villa, et chaque pièce dispose d'un ventilateur. Lors des épisodes de canicule, la température intérieure peut néanmoins augmenter.</p></details>
+      <details><summary>Faut-il une voiture&nbsp;?</summary><p>Une voiture est conseillée pour profiter pleinement de votre séjour et découvrir la région. Les commerces et la pharmacie se trouvent à deux minutes en voiture, et les plages à une vingtaine de minutes. La ligne de bus n°&nbsp;6 permet de rejoindre Toulon en journée, mais ne dessert pas le retour tard le soir.</p></details>
     </div>
   </div>
 </section>
@@ -964,14 +1005,13 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
   <div class="wrap">
     <div class="tete">
       <div>
-        <h2>Le calendrier de l'été 2027.</h2>
-        <span class="pastille-direct">Prix en direct, sans frais de plateforme</span>
+        <h2>Disponibilités et tarifs, été 2027.</h2>
       </div>
-      <p>Huit semaines, du samedi au samedi, du 3 juillet au 28 août 2027. Choisissez votre semaine, puis envoyez votre demande juste en dessous.</p>
+      <p>Du 3 juillet au 28 août 2027, les séjours se réservent à la semaine, du samedi au samedi. Retrouvez ci-dessous les disponibilités et les tarifs de chaque semaine, puis sélectionnez vos dates.</p>
     </div>
     <p class="main mois-fleche">juillet&nbsp;→ août</p>
     <div class="semaines" id="semaines"></div>
-    <p class="taxe"><b>En plus du prix de la semaine</b> : 80&nbsp;€ de ménage et linge par séjour (draps, serviettes et ménage de fin de séjour), et la taxe de séjour, par adulte et par nuit, gratuite pour les moins de 18 ans.</p>
+    <p class="taxe"><b>À prévoir en complément</b> : 80&nbsp;€ par séjour pour le linge de maison (draps et serviettes) et le ménage de fin de séjour, et la taxe de séjour, calculée par adulte et par nuit, dont les moins de 18 ans sont exonérés.</p>
   </div>
 </section>
 
@@ -981,14 +1021,14 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
       <svg class="grands-arcs" viewBox="0 0 200 100" aria-hidden="true"><g fill="none" stroke="#f2b53a" stroke-width="12"><path d="M6 0 A94 94 0 0 0 194 0"/><path d="M30 0 A70 70 0 0 0 170 0"/><path d="M54 0 A46 46 0 0 0 146 0"/><path d="M78 0 A22 22 0 0 0 122 0"/></g></svg>
       <div>
         <p class="scotch-txt">du 3 juillet au 28 août 2027</p>
-        <h2>Rendez-vous cet été&nbsp;?</h2>
-        <p>Choisissez votre semaine, je vous réponds rapidement pour confirmer la disponibilité.</p>
-        <p class="direct-plus"><b>En direct, vous payez moins cher.</b> Pas de frais de service de plateforme : c'est le même séjour, le même accueil, à un meilleur prix. Pour vous rassurer, mes 77 avis sont à lire sur Airbnb.</p>
+        <h2>Préparez votre séjour au Revest.</h2>
+        <p>Choisissez vos dates et adressez-moi votre demande. Je vous répondrai pour vous confirmer les disponibilités.</p>
+        <p class="direct-plus"><b>Les avantages de la réservation directe.</b> Vous réservez auprès de moi, sans frais de service d'une plateforme de réservation : le même séjour, le même accueil, à un meilleur prix. Retrouvez les avis des voyageurs sur Airbnb pour découvrir leur expérience.</p>
         <ol class="etapes">
-          <li>Je vous envoie le contrat de location saisonnière.</li>
-          <li>Vous me le renvoyez signé, avec un acompte de 30&nbsp;% du prix de la location, par virement : votre semaine est réservée.</li>
-          <li>Quelques jours avant d'arriver, vous m'envoyez votre attestation d'assurance villégiature.</li>
-          <li>À votre arrivée, vous réglez le reste de la location, les 80&nbsp;€ de ménage et linge, et la taxe de séjour.</li>
+          <li><b>Votre demande.</b> Je vérifie les disponibilités et je vous transmets le contrat de location saisonnière.</li>
+          <li><b>Votre confirmation.</b> Renvoyez-moi le contrat signé et versez par virement un acompte de 30&nbsp;% du tarif de la location. Votre réservation est alors confirmée.</li>
+          <li><b>Avant votre arrivée.</b> Quelques jours avant votre séjour, transmettez-moi votre attestation d'assurance villégiature.</li>
+          <li><b>À votre arrivée.</b> Réglez le solde de la location, les 80&nbsp;€ de ménage et linge et la taxe de séjour. Prévoyez également le chèque de dépôt de garantie.</li>
         </ol>
         <p class="annul">Annulation : l'acompte est remboursé jusqu'à 30 jours avant l'arrivée.</p>
       </div>
@@ -996,14 +1036,14 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
         <h3>Ma demande de séjour</h3>
         <div class="champs">
           <label>Semaine d'arrivée<select name="semaine" id="semaine" required></select></label>
-          <label>Durée<select name="duree" id="duree"></select></label>
+          <label>Durée du séjour<select name="duree" id="duree"></select></label>
           <p class="large recap" id="recap"></p>
           <label>Voyageurs<select name="voyageurs"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option></select></label>
           <label>Bébé<select name="bebe"><option value="0" selected>Aucun</option><option value="1">1</option><option value="2">2</option></select></label>
           <label class="large">Prénom et nom<input type="text" name="nom" autocomplete="name" placeholder="Prénom Nom" required></label>
           <label>E-mail<input type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr" required></label>
           <label>Téléphone<input type="tel" name="tel" autocomplete="tel" placeholder="06 12 34 56 78"></label>
-          <label class="large">Un mot (facultatif)<input type="text" name="mot" placeholder="Mariage, baptême, enfants, questions…"></label>
+          <label class="large">Votre message (facultatif)<input type="text" name="mot" placeholder="Mariage, baptême, enfants, questions…"></label>
         </div>
         <div class="actions">
           <button type="submit" class="bouton">Envoyer ma demande</button>
@@ -1030,8 +1070,8 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
 </style>
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2>Contact</h2>
-    <p class="main">une question, une envie : je vous réponds</p>
+    <h2>Une question avant votre séjour&nbsp;?</h2>
+    <p>Pour toute information sur le logement, les disponibilités ou les environs, contactez-moi directement. Je serai ravie d'échanger avec vous.</p>
     <ul class="contacts">
       <li><a class="c-tel" href="tel:+33770067568"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 L13 4 L15 10 L12 12.5 C13.5 16 16 18.5 19.5 20 L22 17 L28 19 L28 23 C28 25.5 26 27.5 23.5 27.5 C13.5 27 5 18.5 4.5 8.5 C4.5 6 6.5 4 9 4 Z"/></svg><span>Appeler le 07&nbsp;70&nbsp;06&nbsp;75&nbsp;68</span></a></li>
       <li><a class="c-wa" href="https://wa.me/33770067568" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 27 L6.8 21.5 C5.6 19.6 5 17.6 5 15.5 C5 9.2 10 4.5 16 4.5 C22 4.5 27 9.2 27 15.5 C27 21.8 22 26.5 16 26.5 C13.9 26.5 12 26 10.4 25 Z"/><path d="M12 11.5 C12 15.5 15.5 19.5 20 20 L21.5 18 L19 16.8 L17.8 17.8 C16.2 17 15 15.8 14.2 14.2 L15.2 13 L14 10.5 Z"/></svg><span>Écrire sur WhatsApp</span></a></li>
@@ -1042,7 +1082,7 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
 
 
 <footer>
-  <div class="wrap">Vos vacances au Revest, location de vacances avec piscine au Revest-les-Eaux (Var), à 8&nbsp;km de Toulon. Photographies du lieu, accueil par Aline.</div>
+  <div class="wrap">Vos vacances au Revest, location saisonnière avec piscine privée au Revest-les-Eaux, dans le Var, à 8&nbsp;km de Toulon. Photographies du lieu, accueil par Aline.</div>
 </footer>
 
 <div class="appel" id="appel">
@@ -1102,7 +1142,7 @@ dialog#loupe::backdrop{background:rgba(30,22,16,.88)}
     const m = document.getElementById('mots');
     const ouvert = m.classList.toggle('tout');
     bPlus.setAttribute('aria-expanded', String(ouvert));
-    bPlus.textContent = ouvert ? 'Voir moins d\'avis' : 'Lire d\'autres avis, disponibles sur Airbnb';
+    bPlus.textContent = ouvert ? 'Voir moins d\'avis' : 'Lire d\'autres avis sur Airbnb';
   });
 
   /* Corde à linge */
