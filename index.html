@@ -149,6 +149,35 @@ section{padding:96px 0;position:relative}
 .seul-tel{display:none}
 @media (max-width:900px){.seul-tel{display:block}.seul-ordi{display:none}.option .detail-sup.seul-tel{text-align:center;margin-top:8px}}
 </style>
+<style>
+/* retouches 19/12 après-midi */
+h1,h2,.hero h1{font-family:"Baloo 2",var(--titre)!important;font-weight:800!important;font-variation-settings:normal!important;letter-spacing:0!important;line-height:1.08!important}
+h2,.hero h1{font-size:2.1rem!important}
+.direct-hero strong{font-family:"Baloo 2",var(--titre)!important;font-weight:800!important;font-variation-settings:normal!important;font-size:1.35rem!important;white-space:nowrap}
+.chiffres strong{font-size:clamp(2rem,4vw,2.8rem)!important}
+.papier-ligne::after{content:none!important}
+@media (max-width:700px){
+  h2,.hero h1{font-size:1.5rem!important}
+  .direct-hero strong{font-size:1.15rem!important}
+  .chiffres strong{font-size:1.9rem!important}
+  .chiffres div{padding:14px 12px!important}
+  .atouts ul{row-gap:12px!important;padding:16px 14px!important}
+  .atouts li{display:flex;align-items:center;gap:8px;text-align:left!important;font-size:.85rem!important;padding:0 8px!important}
+  .atouts svg{width:28px!important;height:28px!important;margin:0!important;flex:none}
+  .retrouve{padding-top:30px!important}
+  .retrouve .wrap{gap:14px!important}
+  .album .note{width:86%;margin:0 auto}
+  .papier-ligne{padding:18px 14px 14px 40px!important}
+  .papier-ligne::before{left:28px!important}
+  .papier-ligne h3{font-size:1.45rem!important;margin-bottom:14px!important}
+  .papier-ligne li{font-size:.84rem;white-space:nowrap}
+  .maison .tete > div:first-child > h2,.maison .tete > div:first-child > .main{order:0!important}
+  .maison .maison-dessin{order:0!important;margin:4px auto 0!important}
+}
+.proches .intro-p + .intro-p{margin-top:-1.2em!important}
+@media (max-width:700px){.chiffres{grid-template-columns:1fr 1fr!important;gap:10px!important}.chiffres div{font-size:.85rem;line-height:1.3}}
+.chiffres strong{font-family:"Baloo 2",var(--titre)!important;font-weight:800!important;font-variation-settings:normal!important}
+</style>
 </head>
 <body>
 
@@ -171,7 +200,50 @@ section{padding:96px 0;position:relative}
     <symbol id="rayons" viewBox="0 0 80 60"><g stroke="#f2b53a" stroke-width="5" stroke-linecap="round" fill="none"><path d="M10 50 L24 40"/><path d="M22 18 L32 34"/><path d="M44 6 L44 28"/><path d="M66 14 L56 32"/><path d="M76 40 L62 44"/></g></symbol>
     <filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
     <filter id="crayon2" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
-    <symbol id="revest" viewBox="0 0 400 300"><g fill="none" stroke="#5d6b34" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)"><path d="M0 118 C30 104 60 80 96 70 C120 62 140 60 160 52 C180 44 200 46 222 56 C250 68 270 64 300 74 C330 84 360 96 400 104"/><path d="M100 73 l-2 14 M112 68 l-1 16 M124 64 l-2 15 M136 61 l0 14 M148 57 l-1 16 M160 53 l-1 12 M226 58 l1 14 M238 63 l0 15 M250 66 l1 12 M262 67 l0 13" stroke-width="1.2"/><path d="M262 160 C292 134 330 122 364 126 C382 128 394 134 400 138"/><path d="M44 264 C80 244 104 206 122 178 C138 152 156 126 172 108 L216 108 C234 126 250 154 264 180 C282 210 304 240 340 264" fill="#f8eedc"/><path d="M86 236 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M104 222 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M74 252 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M118 244 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M144 250 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M256 232 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M278 246 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M244 248 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M294 254 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M204 252 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M174 246 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M226 240 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M124 230 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M264 214 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M196 262 l8 -6 M158 262 l-6 -4 M226 262 l6 -5" stroke-width="1.2"/><path d="M180 110 V40 H206 V110 Z" fill="#f8eedc"/><path d="M177 40 H209 V34 H177 Z M181 34 v-4 h4 v4 M189 34 v-4 h4 v4 M197 34 v-4 h4 v4 M205 34 v-4 h4 v4" fill="#f8eedc"/><path d="M190 54 h5 v8 h-5 Z M190 76 h5 v8 h-5 Z" stroke-width="1.3"/><path d="M206 118 V86 H238 V118" fill="#f8eedc"/><path d="M204 87 L221 78 L240 87" fill="#efc2ae"/><path d="M213 96 h5 v6 h-5 Z M227 96 h5 v6 h-5 Z M213 108 h5 v6 h-5 Z" stroke-width="1.3"/><path d="M146 140 V118 H178 V140" fill="#f8eedc"/><path d="M143 119 L162 109 L181 119" fill="#efc2ae"/><path d="M148 118 V100 H159 V118" fill="#f8eedc"/><path d="M147 100 Q153.5 88 160 100 M153.5 90 v-6 M151 84 h5" stroke-width="1.4"/><circle cx="153.5" cy="96" r="2" stroke-width="1.2"/><path d="M164 140 v-10 a4 4 0 0 1 8 0 v10" stroke-width="1.3"/><path d="M130 153 V131 H148 V153" fill="#f8eedc"/><path d="M128 132 L139.0 126 L150 132 Z" fill="#efc2ae"/><path d="M134 135 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M135 143 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M238 153 V131 H258 V153" fill="#f8eedc"/><path d="M236 131 L260 125 L260 131 Z" fill="#efc2ae"/><path d="M243 135 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M243 143 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M123 170 V157 H145 V170" fill="#f8eedc"/><path d="M121 151 L147 157 L121 157 Z" fill="#efc2ae"/><path d="M127 161 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M137 161 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M149 172 V150 H169 V172" fill="#f8eedc"/><path d="M147 144 L171 150 L147 150 Z" fill="#efc2ae"/><path d="M153 154 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M154 162 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M175 173 V160 H199 V173" fill="#f8eedc"/><path d="M173 161 L187.0 156 L201 161 Z" fill="#efc2ae"/><path d="M179 164 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M191 164 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M201 169 V147 H221 V169" fill="#f8eedc"/><path d="M199 148 L211.0 142 L223 148 Z" fill="#efc2ae"/><path d="M205 151 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M206 159 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M225 170 V152 H247 V170" fill="#f8eedc"/><path d="M223 153 L236.0 147 L249 153 Z" fill="#efc2ae"/><path d="M229 156 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M239 156 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M230 164 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M248 174 V156 H266 V174" fill="#f8eedc"/><path d="M246 151 L268 156 L246 156 Z" fill="#efc2ae"/><path d="M252 160 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M253 168 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M110 195 V177 H132 V195" fill="#f8eedc"/><path d="M108 178 L121.0 173 L134 178 Z" fill="#efc2ae"/><path d="M114 181 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M124 181 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M115 189 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M130 197 V184 H148 V197" fill="#f8eedc"/><path d="M128 185 L139.0 179 L150 185 Z" fill="#efc2ae"/><path d="M135 188 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M156 193 V180 H180 V193" fill="#f8eedc"/><path d="M154 181 L168.0 174 L182 181 Z" fill="#efc2ae"/><path d="M160 184 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M172 184 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M181 196 V174 H201 V196" fill="#f8eedc"/><path d="M179 175 L191.0 168 L203 175 Z" fill="#efc2ae"/><path d="M185 178 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M186 186 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M209 198 V183 H233 V198" fill="#f8eedc"/><path d="M207 184 L221.0 177 L235 184 Z" fill="#efc2ae"/><path d="M213 187 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M225 187 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M235 195 V182 H255 V195" fill="#f8eedc"/><path d="M233 182 L257 177 L257 182 Z" fill="#efc2ae"/><path d="M239 186 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M260 193 V180 H278 V193" fill="#f8eedc"/><path d="M258 181 L269.0 176 L280 181 Z" fill="#efc2ae"/><path d="M265 184 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M96 220 V205 H116 V220" fill="#f8eedc"/><path d="M94 206 L106.0 200 L118 206 Z" fill="#efc2ae"/><path d="M100 209 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M122 220 V198 H144 V220" fill="#f8eedc"/><path d="M120 199 L133.0 194 L146 199 Z" fill="#efc2ae"/><path d="M126 202 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M136 202 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M127 210 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M229 217 V199 H251 V217" fill="#f8eedc"/><path d="M227 200 L240.0 195 L253 200 Z" fill="#efc2ae"/><path d="M234 203 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M243 203 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M234 211 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M259 219 V206 H279 V219" fill="#f8eedc"/><path d="M257 206 L281 202 L281 206 Z" fill="#efc2ae"/><path d="M264 210 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M66 262 C62 248 64 236 68 226 C72 236 74 248 70 262 M318 262 C315 250 316 240 319 232 C322 240 324 250 321 262 M330 262 C327 252 328 244 331 236 C334 244 336 252 333 262" fill="#f8eedc"/><path d="M362 262 C363 248 360 238 366 228 M340 228 C346 216 374 214 388 224 C392 230 384 232 374 230 C366 234 350 234 340 228 Z" fill="#f8eedc"/><path d="M24 262 C25 254 23 248 26 242 M12 242 C8 234 18 226 26 230 C32 222 44 226 42 236 C48 240 42 248 34 244 C28 250 16 248 12 242 Z" fill="#f8eedc"/><path d="M0 266 C80 260 200 266 400 260"/><path d="M30 278 h44 M118 284 h62 M238 279 h52 M86 293 h34 M300 291 h48 M190 272 v6 M196 281 v6 M202 272 v5" stroke-width="1.3"/><circle cx="352" cy="38" r="12"/><path d="M352 20 v-7 M370 38 h7 M334 38 h-7 M365 25 l5 -5 M339 25 l-5 -5 M365 51 l5 5 M339 51 l-5 5"/><path d="M262 26 q5 -5 10 0 q5 -5 10 0 M286 38 q4 -4 8 0 q4 -4 8 0"/></g></symbol>
+    <symbol id="illu-plage" viewBox="0 0 240 170"><g fill="none" stroke="#5d6b34" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)">
+<path d="M14 154 C50 138 110 132 156 140 C178 144 196 150 210 156"/><circle cx="40" cy="150" r=".9" fill="#5d6b34" stroke="none"/><circle cx="52" cy="146" r=".9" fill="#5d6b34" stroke="none"/><circle cx="66" cy="152" r=".9" fill="#5d6b34" stroke="none"/><circle cx="84" cy="148" r=".9" fill="#5d6b34" stroke="none"/><circle cx="98" cy="152" r=".9" fill="#5d6b34" stroke="none"/><circle cx="112" cy="146" r=".9" fill="#5d6b34" stroke="none"/><circle cx="126" cy="151" r=".9" fill="#5d6b34" stroke="none"/><circle cx="150" cy="148" r=".9" fill="#5d6b34" stroke="none"/><circle cx="162" cy="152" r=".9" fill="#5d6b34" stroke="none"/><circle cx="76" cy="156" r=".9" fill="#5d6b34" stroke="none"/><circle cx="118" cy="156" r=".9" fill="#5d6b34" stroke="none"/>
+<path d="M70 150 L62 70"/><path d="M62 70 l-1 -8"/>
+<path d="M20 96 Q56 52 108 80 Q102 82 96 88 Q88 82 80 90 Q72 84 64 92 Q54 86 46 94 Q36 88 28 96 Q24 94 20 96 Z" fill="#f8eedc"/>
+<path d="M62 64 L28 96 M62 64 L46 94 M62 64 L64 92 M62 64 L80 90 M62 64 L96 88" stroke-width="1.1"/>
+<path d="M132 152 C136 120 144 90 152 60"/><path d="M140 152 C144 122 150 92 158 62"/>
+<path d="M134 140 l7 1 M136 126 l7 1 M139 112 l7 1 M142 98 l7 1 M145 84 l7 1 M149 72 l6 1" stroke-width="1"/>
+<path d="M156 58 Q130 52 108 76"/><path d="M144.6 56.8 l-5.2 -6.0 M144.6 56.8 l-4.7 6.4 M139.1 57.3 l-5.6 -4.9 M139.1 57.3 l-3.6 6.5 M133.7 58.6 l-5.8 -3.9 M133.7 58.6 l-2.5 6.5 M128.3 60.6 l-5.8 -2.9 M128.3 60.6 l-1.6 6.3 M123.1 63.3 l-5.6 -2.0 M123.1 63.3 l-0.7 5.9 M118.0 66.8 l-5.3 -1.3 M118.0 66.8 l-0.1 5.5 M112.9 71.0 l-4.9 -0.7 M112.9 71.0 l0.4 5.0 " stroke-width="1"/><path d="M156 58 Q134 34 112 38"/><path d="M146.2 48.7 l-0.0 -8.0 M146.2 48.7 l-7.8 1.8 M141.3 45.1 l-0.7 -7.4 M141.3 45.1 l-7.1 2.3 M136.4 42.2 l-1.4 -6.8 M136.4 42.2 l-6.4 2.9 M131.6 40.0 l-2.0 -6.1 M131.6 40.0 l-5.6 3.3 M126.7 38.4 l-2.6 -5.4 M126.7 38.4 l-4.7 3.7 M121.8 37.6 l-3.0 -4.6 M121.8 37.6 l-3.8 4.0 M116.9 37.5 l-3.3 -3.7 M116.9 37.5 l-2.9 4.0 " stroke-width="1"/><path d="M156 58 Q150 30 160 18"/><path d="M154.1 46.3 l5.7 -5.5 M154.1 46.3 l-6.7 -4.4 M153.8 41.1 l5.7 -4.8 M153.8 41.1 l-5.9 -4.5 M153.8 36.3 l5.7 -4.0 M153.8 36.3 l-5.2 -4.7 M154.3 31.8 l5.6 -3.2 M154.3 31.8 l-4.3 -4.8 M155.1 27.8 l5.5 -2.3 M155.1 27.8 l-3.5 -4.9 M156.3 24.1 l5.3 -1.5 M156.3 24.1 l-2.6 -4.8 M158.0 20.9 l4.9 -0.6 M158.0 20.9 l-1.7 -4.7 " stroke-width="1"/><path d="M156 58 Q176 36 196 40"/><path d="M164.9 49.5 l7.8 1.8 M164.9 49.5 l0.0 -8.0 M169.3 46.2 l7.1 2.3 M169.3 46.2 l0.7 -7.4 M173.8 43.6 l6.4 2.9 M173.8 43.6 l1.4 -6.8 M178.2 41.6 l5.5 3.4 M178.2 41.6 l2.1 -6.1 M182.7 40.2 l4.7 3.8 M182.7 40.2 l2.6 -5.4 M187.1 39.5 l3.7 4.0 M187.1 39.5 l3.1 -4.5 M191.6 39.4 l2.8 4.1 M191.6 39.4 l3.4 -3.7 " stroke-width="1"/><path d="M156 58 Q184 54 200 74"/><path d="M167.9 57.4 l4.6 6.5 M167.9 57.4 l5.4 -5.9 M173.3 58.0 l3.6 6.6 M173.3 58.0 l5.6 -4.9 M178.5 59.2 l2.6 6.5 M178.5 59.2 l5.8 -3.9 M183.4 61.0 l1.6 6.3 M183.4 61.0 l5.8 -2.9 M188.0 63.3 l0.7 5.9 M188.0 63.3 l5.6 -2.0 M192.3 66.3 l-0.0 5.5 M192.3 66.3 l5.3 -1.2 M196.3 69.9 l-0.6 4.9 M196.3 69.9 l5.0 -0.5 " stroke-width="1"/>
+<path d="M176 128 q8 -5 16 0 t16 0 t16 0"/><path d="M184 140 q8 -5 16 0 t16 0"/>
+</g></symbol><symbol id="illu-marche" viewBox="0 0 240 170"><g fill="none" stroke="#5d6b34" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)">
+<path d="M12 158 L234 158" stroke-width="1.4"/>
+<path d="M44 70 L44 158 M196 70 L196 158"/>
+<path d="M40 40 L200 40 L210 64 L30 64 Z" fill="#fbf3e2"/><path d="M40 40 L60 40 L52.5 64 L30.0 64 Z" fill="#f3c766" stroke="none"/><path d="M80 40 L100 40 L97.5 64 L75.0 64 Z" fill="#f3c766" stroke="none"/><path d="M120 40 L140 40 L142.5 64 L120.0 64 Z" fill="#f3c766" stroke="none"/><path d="M160 40 L180 40 L187.5 64 L165.0 64 Z" fill="#f3c766" stroke="none"/><path d="M40 40 L200 40 L210 64 L30 64 Z"/><path d="M48 40 L40 64 M68 40 L62 64 M88 40 L85 64 M108 40 L107 64 M132 40 L133 64 M152 40 L155 64 M172 40 L178 64 M192 40 L200 64" stroke-width="1"/>
+<path d="M30 64 q11.25 14 22.5 0 q11.25 14 22.5 0 q11.25 14 22.5 0 q11.25 14 22.5 0 q11.25 14 22.5 0 q11.25 14 22.5 0 q11.25 14 22.5 0 q11.25 14 22.5 0" fill="#fbf3e2"/>
+<path d="M58 100 L100 100 L100 116 L58 116 Z M110 100 L144 100 L144 116 L110 116 Z" fill="#fbf3e2"/><circle cx="66" cy="94" r="6" fill="#f0a35e"/><circle cx="78" cy="94" r="6" fill="#f0a35e"/><circle cx="90" cy="94" r="6" fill="#f0a35e"/><circle cx="72" cy="84" r="6" fill="#f0a35e"/><circle cx="84" cy="84" r="6" fill="#f0a35e"/><circle cx="78" cy="75" r="6" fill="#f0a35e"/><ellipse cx="118" cy="94" rx="7" ry="6" fill="#f3cf5a"/><ellipse cx="132" cy="94" rx="7" ry="6" fill="#f3cf5a"/><ellipse cx="125" cy="84" rx="7" ry="6" fill="#f3cf5a"/>
+<path d="M154 116 q-2 -14 2 -24 M160 116 q0 -16 6 -22 M166 116 q3 -12 10 -16 M150 116 q-4 -10 -2 -16" stroke-width="1.5"/>
+<path d="M36 116 L204 116 L204 128 L36 128 Z" fill="#f8eedc"/><path d="M42 128 L42 158 M198 128 L198 158 M42 140 L198 140 M42 150 L198 150" stroke-width="1.2"/>
+<path d="M208 132 L232 132 L228 158 L212 158 Z" fill="#f8eedc"/><path d="M209 140 L231 140 M210 148 L230 148" stroke-width="1"/>
+<path d="M216 132 q-6 -10 -2 -18 M220 132 q0 -14 6 -18 M224 132 q6 -8 10 -8 M214 132 q-8 -4 -10 -10" stroke-width="1.4"/>
+</g></symbol><symbol id="illu-faron" viewBox="0 0 240 170"><g fill="none" stroke="#5d6b34" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)">
+<path d="M6 122 L62 122 M18 130 L50 130 M12 138 L38 138" stroke-width="1.1"/>
+<path d="M40 158 C60 142 80 134 100 128 C122 120 132 110 148 98 C162 86 170 70 186 66 C200 62 212 72 220 88 C228 102 232 112 236 118 L236 158 Z" fill="#f8eedc"/>
+<path d="M120 158 C150 146 196 140 236 148" stroke-width="1.3"/>
+<path d="M150 112 l4 -7 M170 96 l4 -7 M190 84 l4 -7 M206 92 l4 -7 M216 108 l3 -7 M108 138 l4 -6 M128 128 l4 -6" stroke-width="1"/>
+<path d="M12 112 L200 38" stroke-width="1.4"/>
+<path d="M200 66 L200 30"/><path d="M200 30 L218 30 L218 44 L200 44 Z" fill="#fbf3e2"/>
+<circle cx="112" cy="77" r="3" fill="#fbf3e2"/><path d="M112 80 L112 88"/>
+<rect x="97" y="88" width="30" height="24" rx="5" fill="#fbf3e2"/><rect x="101" y="92" width="22" height="9" rx="2" fill="#cfe3ea" stroke-width="1.2"/><path d="M97 106 L127 106" stroke-width="1.1"/>
+<path d="M160 128 L153 139.7 L156 139.7 L151 148 L169 148 L164 139.7 L167 139.7 Z" fill="#7d8c3e" stroke-width="1.2"/><path d="M160 148 L160 154" stroke-width="1.4"/><path d="M176 120 L169 133.5 L172 133.5 L167 144 L185 144 L180 133.5 L183 133.5 Z" fill="#7d8c3e" stroke-width="1.2"/><path d="M176 144 L176 150" stroke-width="1.4"/><path d="M192 126 L185 137.7 L188 137.7 L183 146 L201 146 L196 137.7 L199 137.7 Z" fill="#7d8c3e" stroke-width="1.2"/><path d="M192 146 L192 152" stroke-width="1.4"/><path d="M212 118 L205 130.6 L208 130.6 L203 140 L221 140 L216 130.6 L219 130.6 Z" fill="#7d8c3e" stroke-width="1.2"/><path d="M212 140 L212 146" stroke-width="1.4"/><path d="M146 136 L139 145.0 L142 145.0 L137 150 L155 150 L150 145.0 L153 145.0 Z" fill="#7d8c3e" stroke-width="1.2"/><path d="M146 150 L146 156" stroke-width="1.4"/>
+<path d="M66 34 q4 -4 8 0 q4 -4 8 0 M88 24 q3 -3 6 0 q3 -3 6 0" stroke-width="1.3"/>
+<path d="M30 158 L236 158" stroke-width="1.3"/>
+</g></symbol><symbol id="illu-sablettes" viewBox="0 0 240 170"><g fill="none" stroke="#5d6b34" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)">
+<path d="M16 28 Q96 62 184 32" stroke-width="1.3"/><path d="M32 34 l0 5" stroke-width="1.1"/><circle cx="32" cy="43" r="4.2" fill="#f3c766" stroke-width="1.2"/><path d="M56 41 l0 5" stroke-width="1.1"/><circle cx="56" cy="50" r="4.2" fill="#f3c766" stroke-width="1.2"/><path d="M81 45 l0 5" stroke-width="1.1"/><circle cx="81" cy="54" r="4.2" fill="#f3c766" stroke-width="1.2"/><path d="M106 46 l0 5" stroke-width="1.1"/><circle cx="106" cy="55" r="4.2" fill="#f3c766" stroke-width="1.2"/><path d="M132 44 l0 5" stroke-width="1.1"/><circle cx="132" cy="53" r="4.2" fill="#f3c766" stroke-width="1.2"/><path d="M158 40 l0 5" stroke-width="1.1"/><circle cx="158" cy="49" r="4.2" fill="#f3c766" stroke-width="1.2"/>
+<path d="M206 14 a16 16 0 1 0 14 26 a12 12 0 1 1 -14 -26 Z" fill="#f3c766"/>
+<path d="M104 112 L236 112" stroke-width="1.2"/>
+<path d="M140 112 L140 84 L156 110 Z" fill="#f3c766" stroke-width="1.3"/><path d="M128 112 L158 112 L154 118 L132 118 Z" fill="#fbf3e2" stroke-width="1.3"/>
+<path d="M200 110 L200 96 L209 110 Z" fill="#f8dfa0" stroke-width="1.1"/><path d="M194 112 L212 112" stroke-width="1.1"/>
+<path d="M96 126 q8 -4 16 0 t16 0 t16 0" stroke-width="1.2"/><path d="M160 128 q8 -4 16 0 t16 0 t16 0" stroke-width="1.2"/><path d="M124 138 q8 -4 16 0 t16 0" stroke-width="1.2"/>
+<path d="M8 150 C40 140 80 140 112 148 C140 154 170 156 196 156" stroke-width="1.4"/><circle cx="24" cy="156" r=".9" fill="#5d6b34" stroke="none"/><circle cx="34" cy="152" r=".9" fill="#5d6b34" stroke="none"/><circle cx="46" cy="158" r=".9" fill="#5d6b34" stroke="none"/><circle cx="70" cy="154" r=".9" fill="#5d6b34" stroke="none"/><circle cx="92" cy="158" r=".9" fill="#5d6b34" stroke="none"/><circle cx="104" cy="152" r=".9" fill="#5d6b34" stroke="none"/><circle cx="120" cy="158" r=".9" fill="#5d6b34" stroke="none"/><circle cx="60" cy="160" r=".9" fill="#5d6b34" stroke="none"/>
+<path d="M58 160 L50 98"/>
+<path d="M12 106 Q46 72 90 96 Q82 96 76 102 Q68 96 60 104 Q52 98 44 106 Q36 100 28 108 Q20 104 12 106 Z" fill="#f8dfa0"/>
+<path d="M49 80 L28 108 M49 80 L44 106 M49 80 L60 104 M49 80 L76 102" stroke-width="1.1"/>
+<path d="M49 80 Q36 90 28 108 L44 106 Q44 92 49 80 Z M49 80 Q58 92 60 104 L76 102 Q66 88 49 80 Z" fill="#f3c766" stroke="none" opacity=".7"/>
+</g></symbol><symbol id="revest" viewBox="0 0 400 300"><g fill="none" stroke="#5d6b34" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)"><path d="M0 118 C30 104 60 80 96 70 C120 62 140 60 160 52 C180 44 200 46 222 56 C250 68 270 64 300 74 C330 84 360 96 400 104"/><path d="M100 73 l-2 14 M112 68 l-1 16 M124 64 l-2 15 M136 61 l0 14 M148 57 l-1 16 M160 53 l-1 12 M226 58 l1 14 M238 63 l0 15 M250 66 l1 12 M262 67 l0 13" stroke-width="1.2"/><path d="M262 160 C292 134 330 122 364 126 C382 128 394 134 400 138"/><path d="M44 264 C80 244 104 206 122 178 C138 152 156 126 172 108 L216 108 C234 126 250 154 264 180 C282 210 304 240 340 264" fill="#f8eedc"/><path d="M86 236 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M104 222 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M74 252 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M118 244 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M144 250 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M256 232 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M278 246 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M244 248 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M294 254 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M204 252 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M174 246 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M226 240 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M124 230 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M264 214 q2 -7 6 -4 q3 -6 7 -1 q5 0 3 5" stroke-width="1.3"/><path d="M196 262 l8 -6 M158 262 l-6 -4 M226 262 l6 -5" stroke-width="1.2"/><path d="M180 110 V40 H206 V110 Z" fill="#f8eedc"/><path d="M177 40 H209 V34 H177 Z M181 34 v-4 h4 v4 M189 34 v-4 h4 v4 M197 34 v-4 h4 v4 M205 34 v-4 h4 v4" fill="#f8eedc"/><path d="M190 54 h5 v8 h-5 Z M190 76 h5 v8 h-5 Z" stroke-width="1.3"/><path d="M206 118 V86 H238 V118" fill="#f8eedc"/><path d="M204 87 L221 78 L240 87" fill="#efc2ae"/><path d="M213 96 h5 v6 h-5 Z M227 96 h5 v6 h-5 Z M213 108 h5 v6 h-5 Z" stroke-width="1.3"/><path d="M146 140 V118 H178 V140" fill="#f8eedc"/><path d="M143 119 L162 109 L181 119" fill="#efc2ae"/><path d="M148 118 V100 H159 V118" fill="#f8eedc"/><path d="M147 100 Q153.5 88 160 100 M153.5 90 v-6 M151 84 h5" stroke-width="1.4"/><circle cx="153.5" cy="96" r="2" stroke-width="1.2"/><path d="M164 140 v-10 a4 4 0 0 1 8 0 v10" stroke-width="1.3"/><path d="M130 153 V131 H148 V153" fill="#f8eedc"/><path d="M128 132 L139.0 126 L150 132 Z" fill="#efc2ae"/><path d="M134 135 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M135 143 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M238 153 V131 H258 V153" fill="#f8eedc"/><path d="M236 131 L260 125 L260 131 Z" fill="#efc2ae"/><path d="M243 135 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M243 143 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M123 170 V157 H145 V170" fill="#f8eedc"/><path d="M121 151 L147 157 L121 157 Z" fill="#efc2ae"/><path d="M127 161 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M137 161 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M149 172 V150 H169 V172" fill="#f8eedc"/><path d="M147 144 L171 150 L147 150 Z" fill="#efc2ae"/><path d="M153 154 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M154 162 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M175 173 V160 H199 V173" fill="#f8eedc"/><path d="M173 161 L187.0 156 L201 161 Z" fill="#efc2ae"/><path d="M179 164 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M191 164 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M201 169 V147 H221 V169" fill="#f8eedc"/><path d="M199 148 L211.0 142 L223 148 Z" fill="#efc2ae"/><path d="M205 151 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M206 159 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M225 170 V152 H247 V170" fill="#f8eedc"/><path d="M223 153 L236.0 147 L249 153 Z" fill="#efc2ae"/><path d="M229 156 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M239 156 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M230 164 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M248 174 V156 H266 V174" fill="#f8eedc"/><path d="M246 151 L268 156 L246 156 Z" fill="#efc2ae"/><path d="M252 160 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M253 168 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M110 195 V177 H132 V195" fill="#f8eedc"/><path d="M108 178 L121.0 173 L134 178 Z" fill="#efc2ae"/><path d="M114 181 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M124 181 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M115 189 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M130 197 V184 H148 V197" fill="#f8eedc"/><path d="M128 185 L139.0 179 L150 185 Z" fill="#efc2ae"/><path d="M135 188 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M156 193 V180 H180 V193" fill="#f8eedc"/><path d="M154 181 L168.0 174 L182 181 Z" fill="#efc2ae"/><path d="M160 184 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M172 184 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M181 196 V174 H201 V196" fill="#f8eedc"/><path d="M179 175 L191.0 168 L203 175 Z" fill="#efc2ae"/><path d="M185 178 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M186 186 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M209 198 V183 H233 V198" fill="#f8eedc"/><path d="M207 184 L221.0 177 L235 184 Z" fill="#efc2ae"/><path d="M213 187 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M225 187 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M235 195 V182 H255 V195" fill="#f8eedc"/><path d="M233 182 L257 177 L257 182 Z" fill="#efc2ae"/><path d="M239 186 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M260 193 V180 H278 V193" fill="#f8eedc"/><path d="M258 181 L269.0 176 L280 181 Z" fill="#efc2ae"/><path d="M265 184 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M96 220 V205 H116 V220" fill="#f8eedc"/><path d="M94 206 L106.0 200 L118 206 Z" fill="#efc2ae"/><path d="M100 209 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M122 220 V198 H144 V220" fill="#f8eedc"/><path d="M120 199 L133.0 194 L146 199 Z" fill="#efc2ae"/><path d="M126 202 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M136 202 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M127 210 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M229 217 V199 H251 V217" fill="#f8eedc"/><path d="M227 200 L240.0 195 L253 200 Z" fill="#efc2ae"/><path d="M234 203 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M243 203 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M234 211 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M259 219 V206 H279 V219" fill="#f8eedc"/><path d="M257 206 L281 202 L281 206 Z" fill="#efc2ae"/><path d="M264 210 h3.5 v5 h-3.5 Z" stroke-width="1.1"/><path d="M66 262 C62 248 64 236 68 226 C72 236 74 248 70 262 M318 262 C315 250 316 240 319 232 C322 240 324 250 321 262 M330 262 C327 252 328 244 331 236 C334 244 336 252 333 262" fill="#f8eedc"/><path d="M362 262 C363 248 360 238 366 228 M340 228 C346 216 374 214 388 224 C392 230 384 232 374 230 C366 234 350 234 340 228 Z" fill="#f8eedc"/><path d="M24 262 C25 254 23 248 26 242 M12 242 C8 234 18 226 26 230 C32 222 44 226 42 236 C48 240 42 248 34 244 C28 250 16 248 12 242 Z" fill="#f8eedc"/><path d="M0 266 C80 260 200 266 400 260"/><path d="M30 278 h44 M118 284 h62 M238 279 h52 M86 293 h34 M300 291 h48 M190 272 v6 M196 281 v6 M202 272 v5" stroke-width="1.3"/><circle cx="352" cy="38" r="12"/><path d="M352 20 v-7 M370 38 h7 M334 38 h-7 M365 25 l5 -5 M339 25 l-5 -5 M365 51 l5 5 M339 51 l-5 5"/><path d="M262 26 q5 -5 10 0 q5 -5 10 0 M286 38 q4 -4 8 0 q4 -4 8 0"/></g></symbol>
     <symbol id="soleil-enfant" viewBox="0 0 120 120"><g filter="url(#crayon2)" stroke-linecap="round" stroke-linejoin="round">
       <path d="M60 30 C78 28 92 44 90 60 C90 78 76 92 58 90 C40 90 28 76 30 58 C30 42 44 30 60 30 Z" fill="#f6c64a" stroke="#e8862f" stroke-width="4"/>
       <path d="M42 48 L76 38 L40 62 L86 50 L44 76 L84 66 L54 86 L78 80" fill="none" stroke="#efa32f" stroke-width="3" opacity=".7"/>
@@ -440,8 +512,7 @@ section{padding:96px 0;position:relative}
   <div class="wrap tete">
     <div>
       <h2>Une journée d'été au Revest.</h2>
-      <p class="main">à chacun son rythme</p>
-      <p>Voici quelques idées pour profiter du domaine tout au long de la journée.</p>
+      <p class="main">et si votre journée ressemblait à cela&nbsp;?</p>
     </div>
     <div class="fleches">
       <button type="button" id="j-prec" aria-label="Moment précédent">←</button>
@@ -517,8 +588,8 @@ section{padding:96px 0;position:relative}
           </ul>
         </div>
       </div>
-      <button type="button" class="pola pa revele" data-grand="piscine-pin"><span class="cadre"><img src="piscine-pin%20%2816%29.jpg" alt="La piscine en plein soleil, les pins et les oliviers autour" loading="lazy"></span><span class="main long">bien exposée au soleil, parasols à disposition</span></button>
-      <button type="button" class="pola pc revele" data-grand="piscine-montagne"><span class="cadre"><img src="piscine-montagne%20%289%29.jpg" alt="La piscine entourée du mont Faron et du Baou de Quatre Oures" loading="lazy"></span><span class="main long">entourée du mont Faron<br>et du Baou&nbsp;de&nbsp;Quatre&nbsp;Oures</span></button>
+      <button type="button" class="pola pa revele" data-grand="piscine-pin"><span class="cadre"><img src="piscine-pin%20%2816%29.jpg" alt="La piscine en plein soleil, les pins et les oliviers autour" loading="lazy"></span><span class="main long">bien exposée au soleil</span></button>
+      <button type="button" class="pola pc revele" data-grand="piscine-montagne"><span class="cadre"><img src="piscine-montagne%20%289%29.jpg" alt="La piscine entourée du mont Faron et du Baou de Quatre Oures" loading="lazy"></span><span class="main long">entre le Faron et le Baou</span></button>
     </div>
   </div>
 </section>
@@ -674,9 +745,8 @@ section{padding:96px 0;position:relative}
     <div class="revele">
       <h2 class="rouge">Des voisins à plumes et à poils.</h2>
       <p class="main">des rencontres qui font partie des vacances</p>
-      <p>Au détour d'un olivier, vous apercevrez peut-être une chèvre, un lama ou quelques poules. Les animaux font partie de notre quotidien : ils vivent en liberté sur le domaine, au milieu des oliviers, des amandiers et des pins, et participent à l'entretien d'une partie de ses 16&nbsp;000&nbsp;m² grâce à l'écopâturage.</p>
-      <p>Petits et grands peuvent prendre le temps de les observer et, avec mon accord, proposer certains fruits ou légumes aux chèvres et aux poules.</p>
-      <p class="regle">Pour respecter leur tranquillité et votre sécurité, les visites dans les enclos se font avec moi, sur rendez-vous.</p>
+      <p>Les animaux font partie de notre quotidien. Chèvres, poules et lamas vivent en liberté sur le domaine, au milieu des oliviers, des amandiers et des pins, et participent à l'entretien d'une partie de ses 16&nbsp;000&nbsp;m² grâce à l'écopâturage.</p>
+      <p>Petits et grands peuvent prendre le temps de les observer et, avec mon accord, donner certains fruits et légumes aux chèvres et aux poules. L'accès aux enclos ne se fait qu'avec moi, sur rendez-vous.</p>
     </div>
     <div class="trio revele">
       <button type="button" class="pola scotch" data-grand="chevre-domaine"><span class="cadre"><img src="chevre-domaine%20%284%29.jpg" alt="Une chèvre du domaine sur les rochers" loading="lazy"></span><span class="main">une habitante ♡</span></button>
@@ -706,6 +776,11 @@ section{padding:96px 0;position:relative}
 .adresses p{margin:0;color:var(--gris);font-size:.97rem}
 .adresses b{display:block;font-family:var(--titre);font-weight:800;color:var(--brique);font-size:1.25rem;margin-bottom:2px}
 .lieux{display:flex;flex-direction:column;margin-top:22px}
+.lieux .avec-illu{display:flex;align-items:center;gap:18px}
+.lieux .avec-illu:nth-child(odd){flex-direction:row-reverse}
+.lieux .avec-illu .txt{flex:1;min-width:0}
+.lieux .illu-lieu{flex:none;width:170px;height:120px}
+@media (max-width:860px){.lieux .illu-lieu{width:96px;height:68px}.lieux .avec-illu{gap:8px}}
 .lieux div{background:#fffaf0;padding:24px 26px;box-shadow:0 8px 20px rgba(58,42,30,.12);position:relative;width:48%}
 .lieux div+div{margin-top:-56px}
 .lieux div:first-child{width:62%;margin:0 auto 30px;text-align:center}
@@ -729,7 +804,7 @@ section{padding:96px 0;position:relative}
 .ou figcaption{font-size:1.15rem;margin-top:4px}
 @media (max-width:760px){.ou{grid-template-columns:1fr;gap:18px}.ou .carte-fr{max-width:320px}.ou .carte-zoom{max-width:260px}}
 .autour .lien{display:inline-block;margin-top:24px;font-weight:700}
-@media (max-width:860px){.lieux div{width:88%}.lieux div+div{margin-top:22px}.lieux div:first-child{width:100%}}
+@media (max-width:860px){.lieux div{width:97%;padding:20px 18px}.lieux div+div{margin-top:22px}.lieux div:first-child{width:100%}}
 .liens{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-weight:700}
 .liens a{color:var(--olive);text-decoration:underline;text-underline-offset:3px}
 .illu-village{display:block;width:100%;max-width:230px;height:auto;margin:4px 0 6px}
@@ -764,10 +839,10 @@ section{padding:96px 0;position:relative}
     <h3 class="a-faire revele">À faire autour de Toulon</h3>
     <div class="lieux revele">
       <div><span class="pastille">à 5 min en voiture</span><svg class="illu-village" viewBox="0 0 400 300" role="img" aria-label="Dessin au crayon du village du Revest-les-Eaux : les maisons en gradins sur son rocher, la tour médiévale, l'église, le mont Caume et le lac"><use href="#revest" width="400" height="300"/></svg><h3>Le village du Revest</h3><p>Perché au pied du mont Caume, ce village provençal invite à flâner dans ses ruelles, à découvrir sa tour médiévale du XIII<sup>e</sup> siècle, son église Saint-Christophe et les abords du lac de Dardennes. Vous y trouverez également une boulangerie et des restaurants.</p></div>
-      <div><span class="pastille">20 min en voiture</span><h3>La plage du Mourillon</h3><p>À seulement 10&nbsp;km, profitez des plages de sable, des pelouses ombragées de palmiers et des promenades en bord de mer.</p></div>
-      <div><span class="pastille">centre de Toulon</span><h3>Le marché provençal</h3><p>Retrouvez les couleurs et les saveurs de la Provence sur le cours Lafayette, du mardi au dimanche matin.</p></div>
-      <div><span class="pastille">Toulon</span><h3>Le téléphérique et le zoo du mont Faron</h3><p>Empruntez le téléphérique pour découvrir un panorama exceptionnel sur la rade de Toulon, profiter des sentiers et visiter le parc animalier.</p></div>
-      <div><span class="pastille">La Seyne-sur-Mer</span><h3>La plage des Sablettes</h3><p>Une grande plage de sable pour les journées en famille, et un marché nocturne pour prolonger les soirées d'été.</p></div>
+      <div class="avec-illu"><article class="txt"><span class="pastille">20 min en voiture</span><h3>La plage du Mourillon</h3><p>À seulement 10&nbsp;km, profitez des plages de sable, des pelouses ombragées de palmiers et des promenades en bord de mer.</p></article><svg class="illu-lieu" aria-hidden="true"><use href="#illu-plage"/></svg></div>
+      <div class="avec-illu"><article class="txt"><span class="pastille">centre de Toulon</span><h3>Le marché provençal</h3><p>Retrouvez les couleurs et les saveurs de la Provence sur le cours Lafayette, du mardi au dimanche matin.</p></article><svg class="illu-lieu" aria-hidden="true"><use href="#illu-marche"/></svg></div>
+      <div class="avec-illu"><article class="txt"><span class="pastille">Toulon</span><h3>Le téléphérique et le zoo du mont Faron</h3><p>Empruntez le téléphérique pour découvrir un panorama exceptionnel sur la rade de Toulon, profiter des sentiers et visiter le parc animalier.</p></article><svg class="illu-lieu" aria-hidden="true"><use href="#illu-faron"/></svg></div>
+      <div class="avec-illu"><article class="txt"><span class="pastille">La Seyne-sur-Mer</span><h3>La plage des Sablettes</h3><p>Une grande plage de sable pour les journées en famille, et un marché nocturne pour prolonger les soirées d'été.</p></article><svg class="illu-lieu" aria-hidden="true"><use href="#illu-sablettes"/></svg></div>
     </div>
     <div class="journee-loin revele">
       <h4>Plus loin, à la journée</h4>
@@ -849,6 +924,7 @@ section{padding:96px 0;position:relative}
 <style>
 .option .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:50px;align-items:center}
 .option .coches small{display:block;font-weight:400;color:var(--gris)}
+.option .intro-sup{margin:0 0 12px}
 .option .en-sup{display:inline-block;background:var(--papier2);color:var(--encre);font-weight:800;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:.35em 1em;margin:4px 0 14px}
 .option .prix{display:inline-block;margin-top:16px;background:var(--soleil);color:var(--encre);font-weight:800;border-radius:999px;padding:.45em 1.1em;font-size:.95rem}
 .option .petit-sup{font-size:.92rem;color:var(--gris);margin-top:10px}
@@ -871,9 +947,8 @@ section{padding:96px 0;position:relative}
 <section class="option" id="option" style="padding-bottom:40px">
   <div class="wrap">
     <div class="revele">
-      <h2>Les petits plaisirs.</h2>
-      <p class="main">Offrez-vous des instants de détente pendant votre séjour</p>
-      <p class="en-sup">En supplément</p>
+      <h2>Offrez-vous des instants de détente pendant votre séjour.</h2>
+      <p class="intro-sup">Sur le domaine, Villa 144, mon espace de détente, vous propose en supplément :</p>
       <div class="liste-bol">
       <ul class="coches">
           <li><span>Hammam privatisé<small>un espace entièrement privatisé pour votre séance</small></span></li>
@@ -896,37 +971,7 @@ section{padding:96px 0;position:relative}
 
 
 
-<style>
-.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:50px}
-.faq details{background:var(--papier2);border-radius:20px 26px 18px 24px;padding:16px 22px;margin-bottom:12px}
-.faq summary{cursor:pointer;font-weight:800;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between;gap:16px;color:var(--olive)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--brique);font-size:1.5rem;line-height:1}
-.faq details[open] summary::after{content:"−"}
-.faq details p{margin-top:.6em;color:var(--gris)}
-@media (max-width:900px){.faq .wrap{grid-template-columns:1fr;gap:6px}}
-</style>
-<section class="faq" id="pratique">
-  <div class="wrap">
-    <div>
-      <h2>Tout ce qu'il faut savoir.</h2>
-      <p class="main">avant de faire les valises</p>
-    </div>
-    <div>
-      <details open><summary>Quand puis-je réserver et pour quelle durée&nbsp;?</summary><p>Le logement est disponible du 3 juillet au 28 août 2027, pour des séjours à la semaine, du samedi au samedi. Vous souhaitez rester plusieurs semaines, voire un mois&nbsp;? Vous êtes les bienvenus&nbsp;! Consultez le calendrier des disponibilités ci-dessous.</p></details>
-      <details><summary>Pouvons-nous inviter nos proches&nbsp;?</summary><p>Bien sûr&nbsp;! Vous pouvez les recevoir pour partager un repas ou profiter de la piscine, dans le respect de la tranquillité des lieux. Le parking peut exceptionnellement accueillir leurs véhicules en soirée. Il vous suffit de m'en informer au préalable.</p></details>
-      <details><summary>La mer est-elle visible depuis la propriété&nbsp;?</summary><p>Oui, vous pourrez apercevoir au loin la Méditerranée et la rade de Toulon, entre deux montagnes.</p></details>
-      <details><summary>La piscine nous est-elle réservée&nbsp;?</summary><p>Oui, elle est réservée aux locataires pendant leur séjour, sans vis-à-vis. Elle est entièrement clôturée et équipée d'un portillon à fermeture sécurisée. Sa profondeur varie de 1,20&nbsp;m à 1,80&nbsp;m, et la baignade est possible jusqu'à 21&nbsp;h. Pensez aux brassards pour les enfants qui ne savent pas nager.</p></details>
-      <details><summary>Le logement est-il adapté aux jeunes enfants&nbsp;?</summary><p>Oui, un lit bébé et une chaise haute sont mis gratuitement à votre disposition. Des diffuseurs anti-moustiques sont également fournis. Vous trouverez un supermarché et une pharmacie à deux minutes en voiture.</p></details>
-      <details><summary>Puis-je venir avec mon animal de compagnie&nbsp;?</summary><p>Pour préserver la tranquillité des chèvres, des poules et des lamas qui vivent sur le domaine, les animaux de compagnie ne sont pas acceptés.</p></details>
-      <details><summary>Quelles sont les règles de vie sur le domaine&nbsp;?</summary><p>Afin de préserver le calme des lieux et du voisinage, les fêtes et les soirées bruyantes ne sont pas autorisées. Vous pouvez profiter de la terrasse tard dans la soirée, en veillant à rester discrets après 23&nbsp;h. Pour des raisons de sécurité, le barbecue reste sous surveillance et les bougies ne sont pas autorisées à l'extérieur. Les visites des enclos des animaux se font avec moi, sur rendez-vous.</p></details>
-      <details><summary>À quelle heure pouvons-nous arriver et repartir&nbsp;?</summary><p>Je vous accueille à partir de 16&nbsp;h le jour de votre arrivée. Le logement est à libérer au plus tard à 10&nbsp;h le jour de votre départ. Un dépôt de garantie de 500&nbsp;€ par chèque vous sera demandé à votre arrivée : il ne sera pas encaissé et vous sera restitué au départ.</p></details>
-      <details><summary>Quelles sont les conditions d'annulation&nbsp;?</summary><p>Votre acompte est intégralement remboursé si vous annulez jusqu'à 30 jours avant votre arrivée. Passé ce délai, l'acompte est conservé, sauf si je parviens à relouer votre semaine : dans ce cas, il vous est remboursé.</p></details>
-      <details><summary>Le logement reste-t-il frais en été&nbsp;?</summary><p>Les murs de pierre épais permettent de conserver une certaine fraîcheur à l'intérieur du rez-de-villa, et chaque pièce dispose d'un ventilateur. Lors des épisodes de canicule, la température intérieure peut néanmoins augmenter.</p></details>
-      <details><summary>Faut-il une voiture&nbsp;?</summary><p>Une voiture est conseillée pour profiter pleinement de votre séjour et découvrir la région. Les commerces et la pharmacie se trouvent à deux minutes en voiture, et les plages à une vingtaine de minutes. La ligne de bus n°&nbsp;6 permet de rejoindre Toulon en journée, mais ne dessert pas le retour tard le soir.</p></details>
-    </div>
-  </div>
-</section>
+
 
 <style>
 .reserver{padding:40px 0 100px}
@@ -1050,6 +1095,38 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
         </div>
         <p id="statut" role="status"></p>
       </form>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:50px}
+.faq details{background:var(--papier2);border-radius:20px 26px 18px 24px;padding:16px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:800;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between;gap:16px;color:var(--olive)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brique);font-size:1.5rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin-top:.6em;color:var(--gris)}
+@media (max-width:900px){.faq .wrap{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="faq" id="pratique">
+  <div class="wrap">
+    <div>
+      <h2>Tout ce qu'il faut savoir.</h2>
+      <p class="main">avant de faire les valises</p>
+    </div>
+    <div>
+      <details open><summary>Quand puis-je réserver et pour quelle durée&nbsp;?</summary><p>Le logement est disponible du 3 juillet au 28 août 2027, pour des séjours à la semaine, du samedi au samedi. Vous souhaitez rester plusieurs semaines, voire un mois&nbsp;? Vous êtes les bienvenus&nbsp;! Le calendrier des disponibilités est juste au-dessus.</p></details>
+      <details><summary>Pouvons-nous inviter nos proches&nbsp;?</summary><p>Bien sûr&nbsp;! Vous pouvez les recevoir pour partager un repas ou profiter de la piscine, dans le respect de la tranquillité des lieux. Le parking peut exceptionnellement accueillir leurs véhicules en soirée. Il vous suffit de m'en informer au préalable.</p></details>
+      <details><summary>La mer est-elle visible depuis la propriété&nbsp;?</summary><p>Oui, vous pourrez apercevoir au loin la Méditerranée et la rade de Toulon, entre deux montagnes.</p></details>
+      <details><summary>La piscine nous est-elle réservée&nbsp;?</summary><p>Oui, elle est réservée aux locataires pendant leur séjour, sans vis-à-vis. Elle est entièrement clôturée et équipée d'un portillon à fermeture sécurisée. Sa profondeur varie de 1,20&nbsp;m à 1,80&nbsp;m, et la baignade est possible jusqu'à 21&nbsp;h. Pensez aux brassards pour les enfants qui ne savent pas nager.</p></details>
+      <details><summary>Le logement est-il adapté aux jeunes enfants&nbsp;?</summary><p>Oui, un lit bébé et une chaise haute sont mis gratuitement à votre disposition. Des diffuseurs anti-moustiques sont également fournis. Vous trouverez un supermarché et une pharmacie à deux minutes en voiture.</p></details>
+      <details><summary>Puis-je venir avec mon animal de compagnie&nbsp;?</summary><p>Pour préserver la tranquillité des chèvres, des poules et des lamas qui vivent sur le domaine, les animaux de compagnie ne sont pas acceptés.</p></details>
+      <details><summary>Quelles sont les règles de vie sur le domaine&nbsp;?</summary><p>Afin de préserver le calme des lieux et du voisinage, les fêtes et les soirées bruyantes ne sont pas autorisées. Vous pouvez profiter de la terrasse tard dans la soirée, en veillant à rester discrets après 23&nbsp;h. Pour des raisons de sécurité, le barbecue reste sous surveillance et les bougies ne sont pas autorisées à l'extérieur. Les visites des enclos des animaux se font avec moi, sur rendez-vous.</p></details>
+      <details><summary>À quelle heure pouvons-nous arriver et repartir&nbsp;?</summary><p>Je vous accueille à partir de 16&nbsp;h le jour de votre arrivée. Le logement est à libérer au plus tard à 10&nbsp;h le jour de votre départ. Un dépôt de garantie de 500&nbsp;€ par chèque vous sera demandé à votre arrivée : il ne sera pas encaissé et vous sera restitué au départ.</p></details>
+      <details><summary>Quelles sont les conditions d'annulation&nbsp;?</summary><p>Votre acompte est intégralement remboursé si vous annulez jusqu'à 30 jours avant votre arrivée. Passé ce délai, l'acompte est conservé, sauf si je parviens à relouer votre semaine : dans ce cas, il vous est remboursé.</p></details>
+      <details><summary>Le logement reste-t-il frais en été&nbsp;?</summary><p>Les murs de pierre épais permettent de conserver une certaine fraîcheur à l'intérieur du rez-de-villa, et chaque pièce dispose d'un ventilateur. Lors des épisodes de canicule, la température intérieure peut néanmoins augmenter.</p></details>
+      <details><summary>Faut-il une voiture&nbsp;?</summary><p>Une voiture est conseillée pour profiter pleinement de votre séjour et découvrir la région. Les commerces et la pharmacie se trouvent à deux minutes en voiture, et les plages à une vingtaine de minutes. La ligne de bus n°&nbsp;6 permet de rejoindre Toulon en journée, mais ne dessert pas le retour tard le soir.</p></details>
     </div>
   </div>
 </section>
