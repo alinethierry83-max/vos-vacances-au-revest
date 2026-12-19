@@ -8,15 +8,15 @@
 <meta name="description" content="Rez-de-villa indépendant pour 6 personnes au Revest-les-Eaux, dans le Var, à 8 km de Toulon : piscine privée sécurisée, grande terrasse sous le pin, vue mer au loin, chèvres, poules et lamas sur le domaine, hôte sur place. En juillet et août, du samedi au samedi.">
 <meta property="og:title" content="Location vacances avec piscine au Revest-les-Eaux (Var), près de Toulon | Vos vacances au Revest">
 <meta property="og:description" content="Une maison entre montagnes et mer, en famille ou entre amis, à 8 km de Toulon. Piscine privée, animaux du domaine, juillet et août.">
-<meta property="og:image" content="photos/grand/piscine-revest-les-eaux.jpg">
-<link rel="preload" href="fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:image" content="https://vosvacancesaurevest.fr/piscine-revest-les-eaux.jpg">
+<link rel="preload" href="fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LodgingBusiness",
   "name": "Vos vacances au Revest",
   "description": "Rez-de-villa indépendant pour 6 personnes avec piscine privée, au Revest-les-Eaux, à 8 km de Toulon.",
-  "image": "photos/grand/piscine-revest-les-eaux.jpg",
+  "image": "https://vosvacancesaurevest.fr/piscine-revest-les-eaux.jpg",
   "address": {"@type": "PostalAddress", "addressLocality": "Le Revest-les-Eaux", "postalCode": "83200", "addressRegion": "Var", "addressCountry": "FR"},
   "telephone": "+33770067568",
   "numberOfRooms": 2,
@@ -30,12 +30,12 @@
 }
 </script>
 <style>
-@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Nunito";src:url(fonts/nunito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Nunito";src:url(fonts/nunito-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Nunito";src:url(fonts/nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:"Righteous";src:url(fonts/righteous-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Caveat";src:url(fonts/caveat-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fraunces-latin-full-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Nunito";src:url(nunito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito";src:url(nunito-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Nunito";src:url(nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Righteous";src:url(righteous-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Caveat";src:url(caveat-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 :root{
   --papier:#f8eedc; --papier2:#f0dfbf; --brique:#c0462e; --brique-f:#9c3521; --orange:#e8862f; --soleil:#f2b53a;
   --olive:#4b5a26; --olive-c:#6b7a3a; --encre:#3a2a1e; --gris:#6e5c4c; --mer:#2a9fc4; --scotch:rgba(242,181,58,.72);
@@ -65,12 +65,10 @@ section{padding:96px 0;position:relative}
 .pola:hover{transform:rotate(calc(var(--r,0deg) * .3)) scale(1.03);box-shadow:0 4px 6px rgba(58,42,30,.14),0 20px 40px rgba(58,42,30,.24);z-index:3}
 .pola .cadre{aspect-ratio:var(--ar,4/3);overflow:hidden;background:var(--papier2)}
 .pola .main{position:absolute;left:6px;right:6px;bottom:7px;font-size:1.35rem;color:var(--encre);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pola:not(.coins)::before{content:"";position:absolute;top:-13px;left:50%;width:88px;height:26px;margin-left:-44px;background:var(--scotch);transform:rotate(var(--sr,-4deg));z-index:2}
-.moment .pola::before{content:none}
-.pola:nth-child(even){--sr:3deg}
-.pola.coins::before,.pola.coins::after{content:"";position:absolute;width:56px;height:22px;background:var(--scotch);z-index:2}
-.pola.coins::before{top:-6px;left:-18px;transform:rotate(-38deg)}
-.pola.coins::after{top:-6px;right:-18px;transform:rotate(38deg)}
+.pola::before,.pola::after{content:"";position:absolute;width:58px;height:22px;background:var(--scotch);z-index:2;pointer-events:none}
+.pola::before{top:-4px;left:-20px;transform:rotate(-40deg)}
+.pola::after{bottom:-4px;right:-20px;transform:rotate(-40deg)}
+.moment .pola::before,.moment .pola::after{content:none}
 .blob{overflow:hidden;background:var(--papier2)}
 .deco{position:absolute;pointer-events:none}
 .revele{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
@@ -247,7 +245,7 @@ section{padding:96px 0;position:relative}
     </div>
     <div class="droite">
     <div class="une">
-      <button type="button" class="photo" data-grand="piscine-ouverture" aria-label="Agrandir : la piscine au pied de la montagne"><img src="photos/petit/piscine-ouverture.jpg" srcset="photos/petit/piscine-ouverture.jpg 405w, photos/grand/piscine-ouverture.jpg 900w" sizes="(max-width:900px) 92vw, 720px" alt="La piscine au pied de la montagne, sous le ciel bleu"></button>
+      <button type="button" class="photo" data-grand="piscine-ouverture" aria-label="Agrandir : la piscine au pied de la montagne"><img src="piscine-ouverture%20%283%29.jpg" srcset="piscine-ouverture%20%283%29.jpg 405w, piscine-ouverture.jpg 900w" sizes="(max-width:900px) 92vw, 720px" alt="La piscine au pied de la montagne, sous le ciel bleu"></button>
       <span class="tampon" aria-hidden="true">Piscine<br>privée</span>
     </div>
     </div>
@@ -298,7 +296,7 @@ section{padding:96px 0;position:relative}
 <section class="retrouve">
   <div class="wrap">
     <div class="collage2 revele">
-      <button type="button" class="blob" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" data-grand="table-terrasse-dressee" aria-label="Agrandir : les repas sous le pin, face à la montagne"><img src="photos/petit/table-terrasse-dressee.jpg" srcset="photos/petit/table-terrasse-dressee.jpg 720w, photos/grand/table-terrasse-dressee.jpg 1600w" sizes="(max-width:900px) 92vw, 600px" alt="La table dressée sur la terrasse à balustres, face à la montagne" loading="lazy"></button>
+      <button type="button" class="blob" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" data-grand="table-terrasse-dressee" aria-label="Agrandir : les repas sous le pin, face à la montagne"><img src="table-terrasse-dressee%20%285%29.jpg" srcset="table-terrasse-dressee%20%285%29.jpg 720w, table-terrasse-dressee.jpg 1600w" sizes="(max-width:900px) 92vw, 600px" alt="La table dressée sur la terrasse à balustres, face à la montagne" loading="lazy"></button>
     </div>
     <div class="revele">
       <h2 class="rouge">Se retrouver en famille ou entre amis.</h2>
@@ -361,12 +359,12 @@ section{padding:96px 0;position:relative}
     <svg class="fil" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C200 40 380 62 520 56 C680 50 840 30 1000 14" fill="none" stroke="#d9c39a" stroke-width="2.5"/></svg>
     <div class="rail" id="rail" tabindex="0" aria-label="Les moments de la journée">
       <svg class="fil2" viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path d="M-200 6 C-60 16 30 26 83 29 S200 42 250 43 S370 53 417 53 S530 52 583 51 S700 42 750 39 S860 30 917 27 S1080 14 1200 6" fill="none" stroke="#d9c39a" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="plateau-piscine"><span class="cadre" style="aspect-ratio:4/3"><img src="photos/petit/plateau-piscine.jpg" alt="Un plateau avec du thé et des pâtisseries, posé au bord de la piscine au soleil" loading="lazy"></span><span class="heure">9 h</span><span class="main">petit déjeuner au bord de la piscine</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="enfants-chevre-blanche"><span class="cadre"><img src="photos/petit/enfants-chevre-blanche.jpg" alt="Deux enfants donnent à manger à une chèvre, les lamas derrière" loading="lazy" style="object-position:0% center"></span><span class="heure">10 h</span><span class="main">le repas des animaux</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="terrasse-table-montagne"><span class="cadre"><img src="photos/petit/terrasse-table-montagne.jpg" alt="La grande table de la terrasse sous le pin, face à la montagne" loading="lazy"></span><span class="heure">12 h 30</span><span class="main">déjeuner à l'ombre du pin</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="piscine-transat"><span class="cadre"><img src="photos/petit/piscine-transat.jpg" alt="Allongée sur un transat au bord de la piscine" loading="lazy"></span><span class="heure">14 h</span><span class="main">baignade et sieste</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="barbecue"><span class="cadre"><img src="photos/petit/barbecue.jpg" alt="Le barbecue à gaz au bord de la terrasse" loading="lazy"></span><span class="heure">20 h</span><span class="main">grillade du soir</span></button></article>
-      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="spa-nuit-maison"><span class="cadre"><img src="photos/petit/spa-nuit-maison.jpg" alt="Le spa extérieur la nuit, eau éclairée et jeux de lumière sur la maison" style="object-position:center 62%" loading="lazy"></span><span class="heure">22 h</span><span class="main">spa (en option)</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="plateau-piscine"><span class="cadre" style="aspect-ratio:4/3"><img src="plateau-piscine%20%2817%29.jpg" alt="Un plateau avec du thé et des pâtisseries, posé au bord de la piscine au soleil" loading="lazy"></span><span class="heure">9 h</span><span class="main">petit déjeuner au bord de la piscine</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="enfants-chevre-blanche"><span class="cadre"><img src="enfants-chevre-blanche%20%287%29.jpg" alt="Deux enfants donnent à manger à une chèvre, les lamas derrière" loading="lazy" style="object-position:0% center"></span><span class="heure">10 h</span><span class="main">le repas des animaux</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="terrasse-table-montagne"><span class="cadre"><img src="terrasse-table-montagne%20%281%29.jpg" alt="La grande table de la terrasse sous le pin, face à la montagne" loading="lazy"></span><span class="heure">12 h 30</span><span class="main">déjeuner à l'ombre du pin</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="piscine-transat"><span class="cadre"><img src="piscine-transat%20%2818%29.jpg" alt="Allongée sur un transat au bord de la piscine" loading="lazy"></span><span class="heure">14 h</span><span class="main">baignade et sieste</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="barbecue"><span class="cadre"><img src="barbecue%20%2812%29.jpg" alt="Le barbecue à gaz au bord de la terrasse" loading="lazy"></span><span class="heure">20 h</span><span class="main">grillade du soir</span></button></article>
+      <article class="moment"><span class="pince" aria-hidden="true"></span><button type="button" class="pola" data-grand="spa-nuit-maison"><span class="cadre"><img src="spa-nuit-maison%20%2810%29.jpg" alt="Le spa extérieur la nuit, eau éclairée et jeux de lumière sur la maison" style="object-position:center 62%" loading="lazy"></span><span class="heure">22 h</span><span class="main">spa (en option)</span></button></article>
     </div>
   </div>
 </section>
@@ -414,7 +412,7 @@ section{padding:96px 0;position:relative}
         <p>Son eau est traitée au sel, automatiquement : elle reste toujours limpide.</p>
     </div>
     <div class="album">
-      <div class="grand revele"><button type="button" class="blob" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" data-grand="piscine-revest-les-eaux" aria-label="Agrandir : la piscine privée face à la montagne"><img src="photos/petit/piscine-revest-les-eaux.jpg" srcset="photos/petit/piscine-revest-les-eaux.jpg 720w, photos/grand/piscine-revest-les-eaux.jpg 1600w" sizes="(max-width:900px) 92vw, 700px" alt="La piscine, le parasol, les transats et le portillon dans le mur rouge, face à la montagne" loading="lazy"></button></div>
+      <div class="grand revele"><button type="button" class="blob" style="display:block;width:100%;border:0;padding:0;cursor:zoom-in" data-grand="piscine-revest-les-eaux" aria-label="Agrandir : la piscine privée face à la montagne"><img src="piscine-revest-les-eaux%20%2819%29.jpg" srcset="piscine-revest-les-eaux%20%2819%29.jpg 720w, piscine-revest-les-eaux.jpg 1600w" sizes="(max-width:900px) 92vw, 700px" alt="La piscine, le parasol, les transats et le portillon dans le mur rouge, face à la montagne" loading="lazy"></button></div>
       <div class="note revele">
         <div class="papier-ligne">
           <h3>Une piscine pensée pour les familles</h3>
@@ -422,12 +420,11 @@ section{padding:96px 0;position:relative}
             <li>Clôturée tout autour <small>(bassin fermé)</small></li>
             <li>Portillon à fermeture sécurisée</li>
             <li>Baignade jusqu'à 21&nbsp;h</li>
-            <li>Enfants sous la surveillance des parents</li>
           </ul>
         </div>
       </div>
-      <button type="button" class="pola pa revele" data-grand="piscine-pin"><span class="cadre"><img src="photos/petit/piscine-pin.jpg" alt="La piscine en plein soleil, les pins et les oliviers autour" loading="lazy"></span><span class="main long">bien exposée au soleil, parasols à disposition</span></button>
-      <button type="button" class="pola pc revele" data-grand="piscine-montagne"><span class="cadre"><img src="photos/petit/piscine-montagne.jpg" alt="La piscine entourée du mont Faron et du Baou de Quatre Oures" loading="lazy"></span><span class="main long">entourée du mont Faron<br>et du Baou&nbsp;de&nbsp;Quatre&nbsp;Oures</span></button>
+      <button type="button" class="pola pa revele" data-grand="piscine-pin"><span class="cadre"><img src="piscine-pin%20%2816%29.jpg" alt="La piscine en plein soleil, les pins et les oliviers autour" loading="lazy"></span><span class="main long">bien exposée au soleil, parasols à disposition</span></button>
+      <button type="button" class="pola pc revele" data-grand="piscine-montagne"><span class="cadre"><img src="piscine-montagne%20%289%29.jpg" alt="La piscine entourée du mont Faron et du Baou de Quatre Oures" loading="lazy"></span><span class="main long">entourée du mont Faron<br>et du Baou&nbsp;de&nbsp;Quatre&nbsp;Oures</span></button>
     </div>
   </div>
 </section>
@@ -481,12 +478,12 @@ section{padding:96px 0;position:relative}
       </ul>
     </div>
     <div class="mur">
-      <button type="button" class="pola revele" data-grand="cuisine-sejour"><span class="cadre"><img src="photos/petit/cuisine-sejour.jpg" alt="La cuisine ouverte et le séjour" loading="lazy"></span><span class="main">cuisine et séjour</span></button>
-      <button type="button" class="pola revele" data-grand="salon-sejour"><span class="cadre"><img src="photos/petit/salon-sejour.jpg" alt="Le salon : canapé d'angle convertible gris, table basse relevable et buffet" loading="lazy"></span><span class="main">le canapé convertible</span></button>
-      <button type="button" class="pola revele" data-grand="chambre-africaine"><span class="cadre"><img src="photos/petit/chambre-africaine.jpg" alt="La chambre à la décoration africaine, avec un lit double" loading="lazy"></span><span class="main">la chambre africaine</span></button>
-      <button type="button" class="pola revele" data-grand="chambre-marine"><span class="cadre"><img src="photos/petit/chambre-marine.jpg" alt="La chambre aux couleurs marines, avec un lit double" loading="lazy"></span><span class="main">la chambre marine</span></button>
-      <button type="button" class="pola revele" data-grand="salle-de-bain-double-vasque"><span class="cadre"><img src="photos/petit/salle-de-bain-double-vasque.jpg" alt="La salle de bain avec double vasque" loading="lazy"></span><span class="main">grande salle de bain</span></button>
-      <button type="button" class="pola revele" data-grand="parking"><span class="cadre"><img src="photos/petit/parking.jpg" alt="Le parking privé, deux voitures garées devant la montagne" loading="lazy"></span><span class="main">2 places de parking privées</span></button>
+      <button type="button" class="pola revele" data-grand="cuisine-sejour"><span class="cadre"><img src="cuisine-sejour%20%2823%29.jpg" alt="La cuisine ouverte et le séjour" loading="lazy"></span><span class="main">cuisine et séjour</span></button>
+      <button type="button" class="pola revele" data-grand="salon-sejour"><span class="cadre"><img src="salon-sejour%20%2815%29.jpg" alt="Le salon : canapé d'angle convertible gris, table basse relevable et buffet" loading="lazy"></span><span class="main">le canapé convertible</span></button>
+      <button type="button" class="pola revele" data-grand="chambre-africaine"><span class="cadre"><img src="chambre-africaine%20%288%29.jpg" alt="La chambre à la décoration africaine, avec un lit double" loading="lazy"></span><span class="main">la chambre africaine</span></button>
+      <button type="button" class="pola revele" data-grand="chambre-marine"><span class="cadre"><img src="chambre-marine%20%2822%29.jpg" alt="La chambre aux couleurs marines, avec un lit double" loading="lazy"></span><span class="main">la chambre marine</span></button>
+      <button type="button" class="pola revele" data-grand="salle-de-bain-double-vasque"><span class="cadre"><img src="salle-de-bain-double-vasque%20%2821%29.jpg" alt="La salle de bain avec double vasque" loading="lazy"></span><span class="main">grande salle de bain</span></button>
+      <button type="button" class="pola revele" data-grand="parking"><span class="cadre"><img src="parking%20%2820%29.jpg" alt="Le parking privé, deux voitures garées devant la montagne" loading="lazy"></span><span class="main">2 places de parking privées</span></button>
     </div>
   </div>
 </section>
@@ -521,14 +518,14 @@ section{padding:96px 0;position:relative}
     </div>
     <div class="mots revele" id="mots">
       <figure><blockquote>Nous avons passé un excellent séjour. La maison est située dans un endroit très calme et paisible, parfait pour se ressourcer. Les enfants ont adoré la piscine privée, les grands espaces et la présence des animaux. Un lieu idéal pour des vacances en famille&nbsp;! […] Aline est une hôte très sympathique, disponible et attentionnée.</blockquote><figcaption>Kara, août 2025</figcaption></figure>
-      <figure><blockquote>Nous avons passé un excellent séjour dans la maison d'Aline, au calme, idéale pour se reposer. La piscine est superbe, très bien entretenue, un vrai plus pour profiter pleinement des journées ensoleillées. Tout était parfait, nous reviendrons avec plaisir&nbsp;!</blockquote><figcaption>Ahmad, juillet 2025</figcaption></figure>
+      <figure><blockquote>Nous avons passé un très bon séjour chez Aline&nbsp;! […] Belle piscine et terrasse avec une belle vue sur les montagnes. Notre fille de 1 an et demi a adoré les animaux&nbsp;! Les environs de la maison sont très calmes, ce que nous avons adoré&nbsp;! De plus, vous pouvez être au village du Revest en 5 minutes, où il y a une jolie boulangerie, une assez grande aire de jeux et deux bons restaurants.</blockquote><figcaption>Gabrielle, mai 2026</figcaption></figure>
       <figure><blockquote>Nous avons passé un magnifique séjour chez Aline. C'est une hôte très gentille, accueillante et disponible, avec de très bons conseils pour visiter les alentours. […] Nous avons pu profiter de la piscine où nous avons passé de supers moments en famille, appréciable lors des fortes chaleurs. La présence d'animaux est vraiment un plus pour les petits comme pour les grands. Enfin, nous avons passé de charmantes soirées sur la terrasse, entre apéritifs et barbecues, tout en ayant cette vue incroyable sur le Mont Faron.</blockquote><figcaption>Julie, juillet 2024</figcaption></figure>
       <figure><blockquote>Excellent séjour dans ce rez-de-villa, l'endroit est totalement privé, dans un quartier calme, dans un environnement très agréable (sur les hauteurs, boisé, à l'ombre). Les atouts principaux sont la terrasse avec barbecue et la piscine. […] Je recommande pour passer des vacances paisibles dans un beau cadre. Nous avons passé un super moment.</blockquote><figcaption>Stéphane, août 2026</figcaption></figure>
       <figure><blockquote>Très bon séjour passé en famille chez Aline&nbsp;! […] La propriétaire était présente dans sa maison mais très discrète, ne nous a dérangé à aucun moment.</blockquote><figcaption>Pandore, juin 2026</figcaption></figure>
       <figure><blockquote>Nous avons passé un bon moment dans le logement. La piscine, la terrasse, le calme et la vue sur les montagnes sont particulièrement géniaux. L'appartement est simple et fonctionnel, il ne manque rien.</blockquote><figcaption>Pia, juillet 2026</figcaption></figure>
       <figure class="plus"><blockquote>[…] Je reviendrais avec plaisir dans ce logement qui m'a réellement permis de me ressourcer.</blockquote><figcaption>Inessa, juin 2026</figcaption></figure>
       <figure class="plus"><blockquote>[…] Le cadre est si paisible, la piscine a notamment été un grand plus&nbsp;! Nous reviendrons avec grand plaisir.</blockquote><figcaption>Yllona, juin 2026</figcaption></figure>
-      <figure class="plus"><blockquote>Nous avons passé un très bon séjour chez Aline&nbsp;! […] Belle piscine et terrasse avec une belle vue sur les montagnes. Notre fille de 1 an et demi a adoré les animaux&nbsp;! Les environs de la maison sont très calmes, ce que nous avons adoré&nbsp;! De plus, vous pouvez être au village du Revest en 5 minutes, où il y a une jolie boulangerie, une assez grande aire de jeux et deux bons restaurants.</blockquote><figcaption>Gabrielle, mai 2026</figcaption></figure>
+      <figure class="plus"><blockquote>Nous avons passé un excellent séjour dans la maison d'Aline, au calme, idéale pour se reposer. La piscine est superbe, très bien entretenue, un vrai plus pour profiter pleinement des journées ensoleillées. Tout était parfait, nous reviendrons avec plaisir&nbsp;!</blockquote><figcaption>Ahmad, juillet 2025</figcaption></figure>
       <figure class="plus"><blockquote>Super séjour chez Aline, logement spacieux bien équipé. Belle vue et grand terrain avec les animaux, super pour les enfants.</blockquote><figcaption>Vanessa, août 2025</figcaption></figure>
       <figure class="plus"><blockquote>Le séjour était parfait&nbsp;! Aline est une excellente hôte, je recommande&nbsp;!</blockquote><figcaption>Mehdi, août 2025</figcaption></figure>
       <figure class="plus"><blockquote>Nous avons apprécié notre séjour chez Aline au maximum. C'était calme, confortable et reposant. […] La piscine était toujours propre et juste pour nous. Les animaux étaient le plus grand pour notre fille. Nous reviendrons certainement chez Aline.</blockquote><figcaption>Ramona, juillet 2025</figcaption></figure>
@@ -569,9 +566,9 @@ section{padding:96px 0;position:relative}
       <p class="regle">Pour votre sécurité et la tranquillité des animaux, l'accès aux enclos est réservé aux visites programmées à l'avance avec moi.</p>
     </div>
     <div class="trio revele">
-      <button type="button" class="pola scotch" data-grand="chevre-domaine"><span class="cadre"><img src="photos/petit/chevre-domaine.jpg" alt="Une chèvre du domaine sur les rochers" loading="lazy"></span><span class="main">une habitante ♡</span></button>
-      <button type="button" class="pola" data-grand="lamas-gros-plan"><span class="cadre"><img src="photos/petit/lamas-gros-plan.jpg" alt="Deux lamas en gros plan, sous les oliviers" loading="lazy"></span><span class="main">les compagnons à 4 pattes</span></button>
-      <button type="button" class="pola" data-grand="poule-domaine"><span class="cadre"><img src="photos/petit/poule-domaine.jpg" alt="Une poule du domaine" loading="lazy"></span><span class="main">les poules</span></button>
+      <button type="button" class="pola scotch" data-grand="chevre-domaine"><span class="cadre"><img src="chevre-domaine%20%284%29.jpg" alt="Une chèvre du domaine sur les rochers" loading="lazy"></span><span class="main">une habitante ♡</span></button>
+      <button type="button" class="pola" data-grand="lamas-gros-plan"><span class="cadre"><img src="lamas-gros-plan%20%282%29.jpg" alt="Deux lamas en gros plan, sous les oliviers" loading="lazy"></span><span class="main">les compagnons à 4 pattes</span></button>
+      <button type="button" class="pola" data-grand="poule-domaine"><span class="cadre"><img src="poule-domaine%20%2811%29.jpg" alt="Une poule du domaine" loading="lazy"></span><span class="main">les poules</span></button>
     </div>
   </div>
 </section>
@@ -642,7 +639,7 @@ section{padding:96px 0;position:relative}
 
     </div>
     <div class="rade revele">
-      <button type="button" class="pola" data-grand="vue-mer-rade-toulon"><span class="cadre"><img src="photos/petit/vue-mer-rade-toulon.jpg" srcset="photos/petit/vue-mer-rade-toulon.jpg 720w, photos/grand/vue-mer-rade-toulon.jpg 1600w" sizes="(max-width:900px) 90vw, 560px" alt="Toulon et sa rade au loin, entre les montagnes" loading="lazy"></span><span class="main">la rade de Toulon</span></button>
+      <button type="button" class="pola" data-grand="vue-mer-rade-toulon"><span class="cadre"><img src="vue-mer-rade-toulon%20%286%29.jpg" srcset="vue-mer-rade-toulon%20%286%29.jpg 720w, vue-mer-rade-toulon.jpg 1600w" sizes="(max-width:900px) 90vw, 560px" alt="Toulon et sa rade au loin, entre les montagnes" loading="lazy"></span><span class="main">la rade de Toulon</span></button>
     </div>
     <h3 class="a-faire revele">À faire autour de Toulon</h3>
     <div class="lieux revele">
@@ -683,7 +680,7 @@ section{padding:96px 0;position:relative}
 </style>
 <section class="histoire" id="histoire">
   <div class="wrap">
-    <button type="button" class="pola coins revele" data-grand="terrasse-grand-pin"><span class="cadre"><img src="photos/petit/terrasse-grand-pin.jpg" srcset="photos/petit/terrasse-grand-pin.jpg 720w, photos/grand/terrasse-grand-pin.jpg 1600w" sizes="(max-width:900px) 90vw, 520px" alt="La grande terrasse à balustres sous le pin" loading="lazy"></span><span class="main">la grande terrasse sous le pin</span></button>
+    <button type="button" class="pola coins revele" data-grand="terrasse-grand-pin"><span class="cadre"><img src="terrasse-grand-pin%20%2813%29.jpg" srcset="terrasse-grand-pin%20%2813%29.jpg 720w, terrasse-grand-pin.jpg 1600w" sizes="(max-width:900px) 90vw, 520px" alt="La grande terrasse à balustres sous le pin" loading="lazy"></span><span class="main">la grande terrasse sous le pin</span></button>
     <div class="revele">
       <span class="badge">Depuis 1961</span>
       <h2 class="rouge">Une histoire de famille.</h2>
@@ -754,7 +751,7 @@ section{padding:96px 0;position:relative}
       <p class="petit-sup">Sur réservation auprès de moi, à régler en plus de la location.</p>
       <p class="detail-sup">Le détail des prestations est sur <a href="https://villa144.com" target="_blank" rel="noopener">villa144.com&nbsp;↗</a></p>
     </div>
-    <button type="button" class="pola revele" data-grand="spa-nocturne-option"><span class="cadre"><img src="photos/petit/spa-nocturne-option.jpg" srcset="photos/petit/spa-nocturne-option.jpg 720w, photos/grand/spa-nocturne-option.jpg 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Le spa du jardin et la paillote éclairés la nuit" loading="lazy"></span><span class="main">le spa, le soir</span></button>
+    <button type="button" class="pola revele" data-grand="spa-nocturne-option"><span class="cadre"><img src="spa-nocturne-option%20%2814%29.jpg" srcset="spa-nocturne-option%20%2814%29.jpg 720w, spa-nocturne-option.jpg 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Le spa du jardin et la paillote éclairés la nuit" loading="lazy"></span><span class="main">le spa, le soir</span></button>
   </div>
 </section>
 
@@ -781,7 +778,7 @@ section{padding:96px 0;position:relative}
       <details open><summary>Quand et pour combien de temps réserver&nbsp;?</summary><p>À la semaine, du samedi au samedi, du 3 juillet au 28 août 2027. Les séjours de plusieurs semaines, jusqu'à un mois, sont les bienvenus. Voir le calendrier plus bas.</p></details>
       <details><summary>Pouvons-nous recevoir nos proches&nbsp;?</summary><p>Oui, pour un repas ou un moment à la piscine, dans le respect du calme. Les invités du soir peuvent exceptionnellement se garer sur le parking. Si vous attendez du monde, dites-le-moi simplement.</p></details>
       <details><summary>La mer se voit-elle vraiment&nbsp;?</summary><p>Oui, depuis le domaine, la mer et la rade de Toulon apparaissent au loin, entre deux montagnes.</p></details>
-      <details><summary>La piscine est-elle privée et sécurisée&nbsp;?</summary><p>Elle est à l'usage exclusif des locataires, sans vis-à-vis, clôturée et équipée d'un portillon à fermeture sécurisée. Sa profondeur va de 1,20&nbsp;m à 1,80&nbsp;m : les enfants qui ne savent pas nager se baignent avec des brassards, sous la surveillance de leurs parents. Baignade jusqu'à 21&nbsp;h.</p></details>
+      <details><summary>La piscine est-elle privée et sécurisée&nbsp;?</summary><p>Elle est à l'usage exclusif des locataires, sans vis-à-vis, clôturée et équipée d'un portillon à fermeture sécurisée. Sa profondeur va de 1,20&nbsp;m à 1,80&nbsp;m : pensez aux brassards pour les enfants qui ne savent pas nager. Baignade jusqu'à 21&nbsp;h.</p></details>
       <details><summary>Est-ce adapté à une famille avec un bébé&nbsp;?</summary><p>Oui. Un lit bébé et une chaise haute sont à votre disposition, gratuitement. La piscine est clôturée, avec un portillon sécurisé, et des diffuseurs anti-moustiques sont fournis. Le supermarché et la pharmacie sont à 2 minutes en voiture.</p></details>
       <details><summary>Les chiens et les chats sont-ils acceptés&nbsp;?</summary><p>Non, les animaux de compagnie ne sont pas acceptés, à cause des chèvres, des poules et des lamas qui vivent en liberté sur le domaine.</p></details>
       <details><summary>Quelles sont les règles du domaine&nbsp;?</summary><p>Pas de fêtes ni de soirées bruyantes. Vous pouvez profiter de la terrasse tard le soir, en restant calme après 23&nbsp;h pour le voisinage. Barbecue sous surveillance, pas de bougies dehors. L'accès aux enclos des animaux est réservé aux visites programmées à l'avance avec moi.</p></details>
@@ -1025,7 +1022,7 @@ dialog#loupe::backdrop{background:rgba(30,22,16,.88)}
   const montrer = (i) => {
     ix = (i + liste.length) % liste.length;
     const p = liste[ix];
-    limg.src = 'photos/grand/' + p.nom + '.jpg';
+    limg.src = p.nom + '.jpg';
     limg.alt = p.leg;
     lleg.textContent = p.leg;
   };
