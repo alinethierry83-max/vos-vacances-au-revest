@@ -193,7 +193,7 @@ section{padding:80px 0}
 @media (max-width:400px){.logo .nom{font-size:1.5rem!important}}
 @media (max-width:370px){.logo .nom{font-size:1.35rem!important}}
 @media (max-width:760px){.proches .fleur-g{width:34px!important;height:34px!important;left:8px!important;top:8px!important}.proches .fleur-d{width:30px!important;height:30px!important;right:8px!important;bottom:8px!important}.proches h2{padding:0 22px}.proches{padding-bottom:56px!important}}
-@media (max-width:900px){.option .sono-pola::before{left:auto!important;right:-8px!important;top:-10px!important}}
+@media (max-width:900px){.option .sono-pola::before{left:50%!important;right:auto!important;top:-12px!important;transform:translateX(-50%) rotate(-4deg)!important}}
 .contacts li{display:flex}
 .contacts a{width:270px}
 @media (max-width:600px){.contacts a{width:min(280px,86vw)}}
@@ -204,7 +204,14 @@ section{padding:80px 0}
 <style>/* poule en bas sur ordinateur */@media (min-width:901px){#animaux .trio .pola:nth-child(3){right:auto;left:7%;top:71cqw;width:25%;--r:-5deg}#animaux .trio .pola:nth-child(3) .main{white-space:nowrap;font-size:1.05rem!important}#animaux .trio{padding-bottom:90px}#animaux .lama-dessin{top:calc(8cqw + 40px);right:6%}}@media (min-width:901px) and (max-width:1200px){#animaux .trio .pola:nth-child(3) .main{font-size:.88rem!important}}</style>
 <style>/* liens légaux */footer .liens-legaux{margin:10px 0 0;font-size:.85rem}footer .liens-legaux a{color:#e9dfc8;text-underline-offset:3px}</style>
 <style>/* mentions (ancien) */footer .mentions{margin-top:12px}footer .mentions summary{cursor:pointer;display:inline-block;color:#e9dfc8;text-decoration:underline;text-underline-offset:3px;font-size:.85rem;list-style:none}footer .mentions summary::-webkit-details-marker{display:none}footer .mentions-txt{text-align:left;max-width:760px;margin:14px auto 0;font-size:.85rem;line-height:1.55}footer .mentions-txt h3{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.1rem;color:#fff4de;margin:16px 0 6px}footer .mentions-txt p{margin:0 0 8px}footer .mentions-txt a{color:#fff4de}</style>
-<style>/* photo de la piscine juste après le titre sur téléphone */@media (max-width:900px){.hero .wrap{display:flex!important;flex-direction:column;gap:0}.hero .wrap>div:first-child,.hero .intro{display:contents}.hero h1{order:1;margin-bottom:8px!important}.hero .intro .accroche{order:2}.hero .droite{order:3;margin-bottom:4px}.hero .intro .accroche{margin-top:0!important}.hero .intro p:not(.accroche){order:4;margin-top:.6em}.hero .direct-hero{order:5;margin-top:22px!important}.hero .droite .une{margin-top:14px}}</style>
+<style>/* téléphone : photo, encadré direct, puis titre et texte */@media (max-width:900px){.hero{padding-top:34px!important}.hero .wrap{display:flex!important;flex-direction:column;gap:0}.hero .wrap>div:first-child,.hero .intro{display:contents}.hero .droite{order:1;margin-bottom:0}.hero .droite .une{margin:0}.hero .direct-hero{order:2;margin-top:18px!important;margin-bottom:26px!important}.hero h1{order:3;margin-bottom:8px!important}.hero .intro .accroche{order:4;margin-top:0!important}.hero .intro p:not(.accroche){order:5;margin-top:.6em}}</style>
+<style>/* encadré direct plus discret sur téléphone */@media (max-width:900px){.hero .direct-hero{width:100%!important;box-sizing:border-box;background:#f6c64a!important;box-shadow:none!important;transform:none!important;padding:10px 16px 11px!important;font-size:.88rem!important;line-height:1.4!important;border-radius:16px 20px 14px 18px!important;text-align:center}.hero .direct-hero strong{font-size:1.05rem!important;margin-bottom:2px!important}.hero .direct-hero .a-partir{white-space:nowrap;font-size:.95rem;margin-top:3px!important;color:var(--brique-f)}}</style>
+<style>/* avis : 3 courts sur téléphone */@media (max-width:640px){.mots:not(.tout) figure{display:none}.mots:not(.tout) figure.tel{display:block}}</style>
+<style>/* avis après la détente sur téléphone */@media (max-width:900px){section.avis{margin-top:0!important;padding-top:20px!important;padding-bottom:46px!important}}</style>
+<style>.lien-detente{color:var(--olive);font-weight:800;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}</style>
+<style>.retrouve .detente-retrouve{margin-top:.7em}</style>
+<style>/* sonothérapie : un seul scotch, en haut au milieu */.option .sono-pola::after{content:none!important}.option .sono-pola::before{left:50%!important;right:auto!important;top:-12px!important;transform:translateX(-50%) rotate(-4deg)!important}</style>
+<style>/* bouton son de la vidéo du spa */.film{position:relative}.son-video{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(30,22,16,.62);color:#fff;display:grid;place-items:center;cursor:pointer;z-index:3;padding:0}.son-video svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.son-video .hp{fill:#fff}.son-video .ondes{display:none}.son-video.actif .ondes{display:inline}.son-video.actif .coupe{display:none}.son-video:focus-visible{outline:3px solid var(--soleil);outline-offset:2px}</style>
 </head>
 <body>
 
@@ -431,7 +438,7 @@ section{padding:80px 0}
         <p>Au Revest-les-Eaux, découvrez un rez-de-villa indépendant pour 6 personnes, à l'écart de l'agitation estivale.</p>
         <p>Commencez la journée face aux montagnes, profitez de la piscine, partagez un déjeuner sous le pin ou partez à la découverte des plages et des villages du Var. De retour à la maison, retrouvez le calme du domaine et savourez les longues soirées d'été sur la terrasse éclairée.</p>
       </div>
-      <p class="direct-hero"><strong>En direct, c'est moins cher.</strong> Même logement, même accueil, mais sans les frais de plateforme. <span class="a-partir">À partir de 1&nbsp;150&nbsp;€ la semaine</span></p>
+      <p class="direct-hero"><strong>En direct, c'est moins cher.</strong><span class="seul-ordi"> Même logement, même accueil, mais sans les frais de plateforme. </span><span class="a-partir">À partir de 1&nbsp;150&nbsp;€ la semaine</span></p>
     </div>
     <div class="droite">
       <svg class="soleil-haut" aria-hidden="true"><use href="#soleil-enfant"/></svg>
@@ -493,6 +500,7 @@ section{padding:80px 0}
       <h2 class="rouge">Des vacances pour profiter</h2>
       <p class="main">l'esprit de la maison</p>
       <p>En famille ou avec votre groupe d'amis, retrouvez le plaisir des moments simples : baignades, jeux, repas à l'ombre du pin et soirées qui se prolongent en extérieur.</p>
+      <p class="detente-retrouve">Et pour une parenthèse de détente, le domaine vous propose aussi, en option, <a href="#option" class="lien-detente">hammam, spa et séances de sonothérapie</a>.</p>
     </div>
   </div>
 </section>
@@ -733,14 +741,14 @@ section{padding:80px 0}
       <figure><blockquote>Nous avons passé un magnifique séjour chez Aline. C'est une hôte très gentille, accueillante et disponible, avec de très bons conseils pour visiter les alentours. […] Nous avons pu profiter de la piscine où nous avons passé de supers moments en famille, appréciable lors des fortes chaleurs. La présence d'animaux est vraiment un plus pour les petits comme pour les grands. Enfin, nous avons passé de charmantes soirées sur la terrasse, entre apéritifs et barbecues, tout en ayant cette vue incroyable sur le Mont Faron.</blockquote><figcaption>Julie, juillet 2024</figcaption></figure>
       <figure><blockquote>Excellent séjour dans ce rez-de-villa, l'endroit est totalement privé, dans un quartier calme, dans un environnement très agréable (sur les hauteurs, boisé, à l'ombre). Les atouts principaux sont la terrasse avec barbecue et la piscine. […] Je recommande pour passer des vacances paisibles dans un beau cadre. Nous avons passé un super moment.</blockquote><figcaption>Stéphane, août 2026</figcaption></figure>
       <figure><blockquote>Très bon séjour passé en famille chez Aline&nbsp;! […] La propriétaire était présente dans sa maison mais très discrète, ne nous a dérangé à aucun moment.</blockquote><figcaption>Pandore, juin 2026</figcaption></figure>
-      <figure><blockquote>Nous avons passé un bon moment dans le logement. La piscine, la terrasse, le calme et la vue sur les montagnes sont particulièrement géniaux. L'appartement est simple et fonctionnel, il ne manque rien.</blockquote><figcaption>Pia, juillet 2026</figcaption></figure>
+      <figure class="tel"><blockquote>Nous avons passé un bon moment dans le logement. La piscine, la terrasse, le calme et la vue sur les montagnes sont particulièrement géniaux. L'appartement est simple et fonctionnel, il ne manque rien.</blockquote><figcaption>Pia, juillet 2026</figcaption></figure>
       <figure class="plus"><blockquote>[…] Je reviendrais avec plaisir dans ce logement qui m'a réellement permis de me ressourcer.</blockquote><figcaption>Inessa, juin 2026</figcaption></figure>
       <figure class="plus"><blockquote>[…] Le cadre est si paisible, la piscine a notamment été un grand plus&nbsp;! Nous reviendrons avec grand plaisir.</blockquote><figcaption>Yllona, juin 2026</figcaption></figure>
       <figure class="plus"><blockquote>Nous avons passé un excellent séjour dans la maison d'Aline, au calme, idéale pour se reposer. La piscine est superbe, très bien entretenue, un vrai plus pour profiter pleinement des journées ensoleillées. Tout était parfait, nous reviendrons avec plaisir&nbsp;!</blockquote><figcaption>Ahmad, juillet 2025</figcaption></figure>
-      <figure class="plus"><blockquote>Super séjour chez Aline, logement spacieux bien équipé. Belle vue et grand terrain avec les animaux, super pour les enfants.</blockquote><figcaption>Vanessa, août 2025</figcaption></figure>
+      <figure class="plus tel"><blockquote>Super séjour chez Aline, logement spacieux bien équipé. Belle vue et grand terrain avec les animaux, super pour les enfants.</blockquote><figcaption>Vanessa, août 2025</figcaption></figure>
       <figure class="plus"><blockquote>Le séjour était parfait&nbsp;! Aline est une excellente hôte, je recommande&nbsp;!</blockquote><figcaption>Mehdi, août 2025</figcaption></figure>
       <figure class="plus"><blockquote>Nous avons apprécié notre séjour chez Aline au maximum. C'était calme, confortable et reposant. […] La piscine était toujours propre et juste pour nous. Les animaux étaient le plus grand pour notre fille. Nous reviendrons certainement chez Aline.</blockquote><figcaption>Ramona, juillet 2025</figcaption></figure>
-      <figure class="plus"><blockquote>Un paysage idyllique avec une vue imprenable. L'accueil a été parfait, Aline est très accueillante et disponible. […] Vous pouvez y aller les yeux fermés.</blockquote><figcaption>Sébastien, septembre 2024</figcaption></figure>
+      <figure class="plus tel"><blockquote>Un paysage idyllique avec une vue imprenable. L'accueil a été parfait, Aline est très accueillante et disponible. […] Vous pouvez y aller les yeux fermés.</blockquote><figcaption>Sébastien, septembre 2024</figcaption></figure>
       <figure class="plus"><blockquote>Un petit havre de paix. La maison d'Aline est très bien située, au calme et la piscine et la terrasse sont un vrai plus non négligeable&nbsp;! Aline est une hôte très agréable et réactive. Nous reviendrons avec plaisir si nous passons dans la région.</blockquote><figcaption>Emilie, juillet 2024</figcaption></figure>
       <figure class="plus"><blockquote>[…] L'endroit est charmant et très paisible. Les animaux et la piscine ont été très appréciés par nos enfants et nous-mêmes. Aline est très accueillante, solaire et très réactive. Nous sommes ravis de cette rencontre.</blockquote><figcaption>Chloé, juillet 2024</figcaption></figure>
       <figure class="plus"><blockquote>Le cadre était parfait, apaisant, mention spéciale pour les animaux, les enfants ont adoré, et surtout très propre. Hôte très agréable et chaleureuse. Nous reviendrons avec certitude.</blockquote><figcaption>Djamilla, juillet 2022</figcaption></figure>
@@ -989,14 +997,14 @@ section{padding:80px 0}
           <li><span>Spa extérieur privatisé le soir<small>avec une collation</small></span></li>
           <li><span>Séance de sonothérapie en plein air<small>seul ou à deux, au son des bols tibétains, des bols de cristal et du gong, au milieu de la nature</small></span></li>
         </ul>
-        <button type="button" class="pola sono-pola" data-grand-src="sonotherapie-gong-bols.jpg"><span class="cadre"><img src="sonotherapie-gong-bols.jpg" alt="La salle de sonothérapie : le gong, les bols tibétains et le tambour, face au jardin" loading="lazy"></span><span class="main">la salle de sonothérapie</span></button>
+        <button type="button" class="pola sono-pola" data-grand-src="sonotherapie-gong-bols.jpg"><span class="cadre"><img src="sonotherapie-gong-bols.jpg" alt="Gong et bols tibétains pour la sonothérapie" loading="lazy"></span><span class="main">sonothérapie</span></button>
 
       </div>
       <p class="prix">−15&nbsp;% pour les voyageurs de la location, à voir directement avec moi</p>
       <p class="detail-sup seul-ordi"><a href="https://villa144.com" target="_blank" rel="noopener">Découvrir les prestations sur villa144.com&nbsp;↗</a></p>
     </div>
     <div class="film-zone revele">
-      <div class="film"><video src="spa-nocturne-location.mp4" poster="spa-nocturne-location.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Le spa extérieur, le soir"></video></div>
+      <div class="film"><video src="spa-nocturne-location.mp4" poster="spa-nocturne-location.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Le spa extérieur, le soir"></video><button type="button" class="son-video" id="son-spa" aria-label="Activer le son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hp" d="M4 9h4l5-4v14l-5-4H4z"/><path class="coupe" d="M16 9l5 6M21 9l-5 6"/><path class="ondes" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg></button></div>
       <p class="film-leg">le spa, le soir</p>
       <p class="detail-sup seul-tel"><a href="https://villa144.com" target="_blank" rel="noopener">Découvrir les prestations sur villa144.com&nbsp;↗</a></p>
     </div>
@@ -1202,6 +1210,17 @@ footer{background:var(--olive);color:#e9dfc8;text-align:center;padding:26px 0;fo
 </section>
 
 
+<script>/* téléphone : environs, puis détente, puis avis */
+if (window.matchMedia('(max-width:900px)').matches) {
+  const autour = document.getElementById('autour'), option = document.getElementById('option'), avis = document.querySelector('section.avis');
+  if (autour && option && avis) { autour.after(option); option.after(avis); }
+}
+</script>
+<script>/* son de la vidéo du spa */
+(function(){const b=document.getElementById('son-spa');if(!b)return;const v=b.parentElement.querySelector('video');
+b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.volume=1;v.play().catch(function(){});}
+const on=!v.muted;b.classList.toggle('actif',on);b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'Couper le son':'Activer le son');});})();
+</script>
 <footer>
   <div class="wrap">Vos vacances au Revest, location saisonnière avec piscine privée au Revest-les-Eaux, dans le Var, à 8&nbsp;km de Toulon. Photographies du lieu, accueil par Aline.
   <p class="liens-legaux"><a href="mentions-legales.html">Mentions légales</a> · <a href="politique-de-confidentialite.html">Politique de confidentialité</a></p></div>
